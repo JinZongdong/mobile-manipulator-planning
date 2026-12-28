@@ -1,0 +1,1537 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- 由 Microsoft Visio, SVG Export 生成 proposed_ub4_method_visio_zh.svg 中文流程图 -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events"
+		xmlns:v="http://schemas.microsoft.com/visio/2003/SVGExtensions/" width="11.9in" height="6.99in" viewBox="0 0 856.8 503.28"
+		xml:space="preserve" color-interpolation-filters="sRGB" class="st97">
+	<v:documentProperties v:langID="2052" v:metric="true" v:viewMarkup="false"/>
+
+	<style type="text/css">
+	<![CDATA[
+		.st1 {fill:#ffffff;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st2 {fill:#f5f5f5;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st3 {fill:none;stroke:#007091;stroke-dasharray:9.8,7;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.4}
+		.st4 {fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.85}
+		.st5 {fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st6 {fill:#000000;font-family:宋体;font-size:0.874992em}
+		.st7 {fill:#000000;font-family:宋体;font-size:0.75em}
+		.st8 {fill:#000000;font-family:宋体;font-size:1.00001em}
+		.st9 {font-size:1em}
+		.st10 {fill:#dceaf6;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.85}
+		.st11 {fill:#efefef;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.85}
+		.st12 {fill:#f8e2df;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.85}
+		.st13 {fill:#000000;font-family:宋体;font-size:0.708344em}
+		.st14 {fill:#000000;font-family:宋体;font-size:1.33333em}
+		.st15 {fill:#ffffff;stroke:#2e4252;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st16 {fill:#27587c;stroke:#27587c;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.65}
+		.st17 {stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.85}
+		.st18 {stroke:#27587c;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st19 {fill:#cad3db;stroke:#2e4252;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.45}
+		.st20 {fill:#c26a63;stroke:#c26a63;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.65}
+		.st21 {fill:#e1eaf1;stroke:#2e4252;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.65}
+		.st22 {stroke:#2e4252;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.8}
+		.st23 {fill:#2e4252;stroke:#2e4252;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.4}
+		.st24 {stroke:#2e4252;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.7}
+		.st25 {fill:#c26a63;stroke:#2e4252;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.4}
+		.st26 {fill:#ffffff;stroke:#2e4252;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.65}
+		.st27 {marker-end:url(#mrkr4-224);stroke:#27587c;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.7}
+		.st28 {fill:#27587c;fill-opacity:1;stroke:#27587c;stroke-opacity:1;stroke-width:0.28}
+		.st29 {stroke:#8e9da9;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.45}
+		.st30 {stroke:#798a96;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.55}
+		.st31 {fill:#000000;font-family:宋体;font-size:0.916672em}
+		.st32 {fill:#fafafa;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.8}
+		.st33 {fill:#dadada;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.8}
+		.st34 {fill:#ffffff;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.8}
+		.st35 {marker-end:url(#mrkr4-290);stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.85}
+		.st36 {fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-width:0.32075471698113}
+		.st37 {fill:#000000;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.65}
+		.st38 {fill:#ffffff;stroke:#637785;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.65}
+		.st39 {stroke:#6f808d;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.45}
+		.st40 {stroke:#27587c;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.85}
+		.st41 {stroke:#b2635d;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.85}
+		.st42 {fill:#f7f9fa;stroke:#c6cfd5;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.35}
+		.st43 {fill:#36434d;stroke:#25333e;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.55}
+		.st44 {fill:#26313b;stroke:#25333e;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.55}
+		.st45 {fill:none;stroke:#596974;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.35}
+		.st46 {fill:#bccad5;stroke:#1f2e39;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.45}
+		.st47 {fill:#3c4f5d;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st48 {fill:#85929c;stroke:#25333e;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.55}
+		.st49 {fill:#9baab5;stroke:#25333e;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.55}
+		.st50 {fill:#afc0cd;stroke:#25333e;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.55}
+		.st51 {fill:#9dadb7;stroke:#25333e;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.55}
+		.st52 {fill:#b7c9d5;stroke:#25333e;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.55}
+		.st53 {fill:#cfe3f1;stroke:#25333e;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.55}
+		.st54 {fill:#788791;stroke:#25333e;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.55}
+		.st55 {fill:#8c9da9;stroke:#25333e;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.55}
+		.st56 {fill:#9eb1bf;stroke:#25333e;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.55}
+		.st57 {stroke:#42505b;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.5}
+		.st58 {fill:#394955;stroke:#25333e;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.55}
+		.st59 {fill:#435563;stroke:#25333e;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.55}
+		.st60 {fill:#bfccd5;stroke:#25333e;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.55}
+		.st61 {fill:#dfeff9;stroke:#25333e;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.55}
+		.st62 {stroke:#273743;stroke-linecap:round;stroke-linejoin:round;stroke-width:11.29}
+		.st63 {stroke:#e4ebf0;stroke-linecap:round;stroke-linejoin:round;stroke-width:9.99}
+		.st64 {stroke:#273743;stroke-linecap:round;stroke-linejoin:round;stroke-width:9.85}
+		.st65 {stroke:#e4ebf0;stroke-linecap:round;stroke-linejoin:round;stroke-width:8.55}
+		.st66 {fill:#435563;stroke:#1e2d38;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.5}
+		.st67 {fill:#c6d3dd;stroke:#1e2d38;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.35}
+		.st68 {fill:#657681;stroke:#25333e;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.55}
+		.st69 {fill:#768996;stroke:#25333e;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.55}
+		.st70 {fill:#859ba9;stroke:#25333e;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.55}
+		.st71 {fill:#3a4a56;stroke:#25333e;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.55}
+		.st72 {fill:#445664;stroke:#25333e;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.55}
+		.st73 {fill:#4d6171;stroke:#25333e;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.55}
+		.st74 {fill:#2f3e4a;stroke:#25333e;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.55}
+		.st75 {fill:#374856;stroke:#25333e;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.55}
+		.st76 {fill:#3e5161;stroke:#25333e;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.55}
+		.st77 {fill:#515f68;stroke:#25333e;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.55}
+		.st78 {fill:#5e6e79;stroke:#25333e;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.55}
+		.st79 {fill:#6a7c89;stroke:#25333e;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.55}
+		.st80 {fill:#ae5a54;stroke:#25333e;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.55}
+		.st81 {fill:#ca6962;stroke:#25333e;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.55}
+		.st82 {fill:#e4776f;stroke:#25333e;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.55}
+		.st83 {fill:#e1ede1;stroke:#6f9179;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.45}
+		.st84 {fill:#b59742;stroke:#25333e;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.55}
+		.st85 {fill:#d3b04d;stroke:#25333e;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.55}
+		.st86 {fill:#eec757;stroke:#25333e;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.55}
+		.st87 {stroke:#27587c;stroke-dasharray:5.95,4.25;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.85}
+		.st88 {marker-end:url(#mrkr4-565);stroke:#27587c;stroke-dasharray:5.95,4.25;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.85}
+		.st89 {fill:#27587c;fill-opacity:1;stroke:#27587c;stroke-opacity:1;stroke-width:0.32075471698113}
+		.st90 {fill:#27587c;font-family:宋体;font-size:0.75em}
+		.st91 {fill:#000000;font-family:宋体;font-size:0.666664em}
+		.st92 {fill:#dceaf6;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.8}
+		.st93 {marker-end:url(#mrkr4-565);stroke:#27587c;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.85}
+		.st94 {fill:#27587c;font-family:宋体;font-size:0.708344em}
+		.st95 {fill:#f8e2df;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.8}
+		.st96 {fill:#efefef;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.8}
+		.st97 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	]]>
+	</style>
+
+	<defs id="Markers">
+		<g id="lend4">
+			<path d="M 2 1 L 0 0 L 2 -1 L 2 1 " style="stroke:none"/>
+		</g>
+		<marker id="mrkr4-224" class="st28" v:arrowType="4" v:arrowSize="1" v:setback="7.14286" refX="-7.1428571428571"
+				orient="auto" markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend4" transform="scale(-3.5714285714286,-3.5714285714286) "/>
+		</marker>
+		<marker id="mrkr4-290" class="st36" v:arrowType="4" v:arrowSize="1" v:setback="6.23529" refX="-6.2352941176471"
+				orient="auto" markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend4" transform="scale(-3.1176470588235,-3.1176470588235) "/>
+		</marker>
+		<marker id="mrkr4-565" class="st89" v:arrowType="4" v:arrowSize="1" v:setback="6.23529" refX="-6.2352941176471"
+				orient="auto" markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend4" transform="scale(-3.1176470588235,-3.1176470588235) "/>
+		</marker>
+	</defs>
+	<g v:mID="5" v:index="2" v:groupContext="foregroundPage">
+		<title>中文流程图</title>
+		<v:pageProperties v:drawingScale="0.0393701" v:pageScale="0.0393701" v:drawingUnits="24" v:shadowOffsetX="8.50394"
+				v:shadowOffsetY="-8.50394"/>
+		<g id="shape1-1" v:mID="1" v:groupContext="shape">
+			<title>White_Paper_Background</title>
+			<rect x="0" y="0" width="856.8" height="503.28" class="st1"/>
+		</g>
+		<g id="shape3-3" v:mID="3" v:groupContext="shape" transform="translate(305.28,-252)">
+			<title>Action_Selection_Panel</title>
+			<rect x="0" y="375.84" width="514.08" height="127.44" class="st2"/>
+		</g>
+		<g id="shape4-5" v:mID="4" v:groupContext="shape" transform="translate(23.04,-38.16)">
+			<title>Execution_Recovery_Enclosure</title>
+			<rect x="0" y="301.68" width="797.76" height="201.6" rx="10.08" ry="10.08" class="st3"/>
+		</g>
+		<g id="shape49-7" v:mID="49" v:groupContext="shape" transform="translate(25.92,-389.52)">
+			<title>Input_Label_0</title>
+			<rect x="0" y="468.72" width="70.56" height="34.56" class="st4"/>
+		</g>
+		<g id="shape50-9" v:mID="50" v:groupContext="shape" transform="translate(28.8,-390.96)">
+			<title>Input_Label_0_Text</title>
+			<desc>语言指令</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="32.4" cy="487.44" width="64.8" height="31.68"/>
+			<rect x="0" y="471.6" width="64.8" height="31.68" class="st5"/>
+			<text x="11.4" y="490.59" class="st6" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>语言指令</text>		</g>
+		<g id="shape56-12" v:mID="56" v:groupContext="shape" transform="translate(25.92,-349.92)">
+			<title>Input_Label_1</title>
+			<rect x="0" y="468.72" width="70.56" height="34.56" class="st4"/>
+		</g>
+		<g id="shape57-14" v:mID="57" v:groupContext="shape" transform="translate(28.8,-351.36)">
+			<title>Input_Label_1_Text</title>
+			<desc>场景状态</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="32.4" cy="487.44" width="64.8" height="31.68"/>
+			<rect x="0" y="471.6" width="64.8" height="31.68" class="st5"/>
+			<text x="11.4" y="490.59" class="st6" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>场景状态</text>		</g>
+		<g id="shape63-17" v:mID="63" v:groupContext="shape" transform="translate(25.92,-310.32)">
+			<title>Input_Label_2</title>
+			<rect x="0" y="468.72" width="70.56" height="34.56" class="st4"/>
+		</g>
+		<g id="shape64-19" v:mID="64" v:groupContext="shape" transform="translate(28.8,-311.76)">
+			<title>Input_Label_2_Text</title>
+			<desc>载荷与臂姿</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="32.4" cy="487.44" width="64.8" height="31.68"/>
+			<rect x="0" y="471.6" width="64.8" height="31.68" class="st5"/>
+			<text x="6.15" y="490.59" class="st6" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>载荷与臂姿</text>		</g>
+		<g id="shape70-22" v:mID="70" v:groupContext="shape" transform="translate(25.92,-270.72)">
+			<title>Input_Label_3</title>
+			<rect x="0" y="468.72" width="70.56" height="34.56" class="st4"/>
+		</g>
+		<g id="shape71-24" v:mID="71" v:groupContext="shape" transform="translate(28.8,-272.16)">
+			<title>Input_Label_3_Text</title>
+			<desc>轮地状态</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="32.4" cy="487.44" width="64.8" height="31.68"/>
+			<rect x="0" y="471.6" width="64.8" height="31.68" class="st5"/>
+			<text x="11.4" y="490.59" class="st6" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>轮地状态</text>		</g>
+		<g id="shape90-27" v:mID="90" v:groupContext="shape" transform="translate(689.76,-355.68)">
+			<title>Rejected_Candidate_Caption</title>
+			<desc>筛选失败换候选</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="58.32" cy="497.16" width="116.65" height="12.24"/>
+			<rect x="0" y="491.04" width="116.64" height="12.24" class="st5"/>
+			<text x="22.32" y="499.86" class="st7" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>筛选失败：换候选</text>		</g>
+		<g id="shape91-30" v:mID="91" v:groupContext="shape" transform="translate(750.24,-281.52)">
+			<title>Admissible_Action_Caption</title>
+			<desc>通过</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="27.72" cy="496.44" width="55.44" height="13.68"/>
+			<rect x="0" y="489.6" width="55.44" height="13.68" class="st5"/>
+			<text x="18.72" y="499.14" class="st7" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>通过</text>		</g>
+		<g id="shape92-33" v:mID="92" v:groupContext="shape" transform="translate(350.64,249.12) rotate(-90)">
+			<title>Next_Target_Return_Caption</title>
+			<desc>仍有未完成目标</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="36" cy="497.52" width="72" height="11.52"/>
+			<rect x="0" y="491.76" width="72" height="11.52" class="st5"/>
+			<text x="4.5" y="500.22" class="st7" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>仍有未完成目标</text>		</g>
+		<g id="shape103-36" v:mID="103" v:groupContext="shape" transform="translate(311.04,-396)">
+			<title>Method_Title</title>
+			<desc>2 力学引导的任务与运动规划</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="140.4" cy="494.28" width="280.8" height="18"/>
+			<rect x="0" y="485.28" width="280.8" height="18" class="st5"/>
+			<text x="59.4" y="497.88" class="st8" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>2  力学引导的任务与运动规划</text>		</g>
+		<g id="shape104-39" v:mID="104" v:groupContext="shape" transform="translate(311.04,-382.32)">
+			<title>Method_Subtitle</title>
+			<desc>顺序、停车位、路线和速度共同筛选</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="140.4" cy="497.16" width="280.8" height="12.24"/>
+			<rect x="0" y="491.04" width="280.8" height="12.24" class="st5"/>
+			<text x="68.4" y="499.86" class="st7" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>顺序、停车位、路线和速度共同筛选</text>		</g>
+		<g id="shape105-42" v:mID="105" v:groupContext="shape" transform="translate(190.8,-302.4)">
+			<title>Task_Parking_Candidates</title>
+			<rect x="0" y="452.88" width="108" height="50.4" class="st4"/>
+		</g>
+		<g id="shape106-44" v:mID="106" v:groupContext="shape" transform="translate(193.68,-303.84)">
+			<title>Task_Parking_Candidates_Text</title>
+			<desc>任务与停车位 候选集合</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="51.12" cy="479.52" width="102.24" height="47.52"/>
+			<rect x="0" y="455.76" width="102.24" height="47.52" class="st5"/>
+			<text x="19.62" y="476.37" class="st6" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>任务与停车位<v:newlineChar/><tspan
+						x="30.12" dy="1.2em" class="st9">候选集合</tspan></text>		</g>
+		<g id="shape107-48" v:mID="107" v:groupContext="shape" transform="translate(316.8,-302.4)">
+			<title>Geometry_IK</title>
+			<rect x="0" y="452.88" width="97.2" height="50.4" class="st4"/>
+		</g>
+		<g id="shape108-50" v:mID="108" v:groupContext="shape" transform="translate(319.68,-303.84)">
+			<title>Geometry_IK_Text</title>
+			<desc>几何与逆运动学 可行性</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="45.72" cy="479.52" width="91.44" height="47.52"/>
+			<rect x="0" y="455.76" width="91.44" height="47.52" class="st5"/>
+			<text x="8.97" y="476.37" class="st6" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>几何与逆运动学<v:newlineChar/><tspan
+						x="29.97" dy="1.2em" class="st9">可行性</tspan></text>		</g>
+		<g id="shape109-54" v:mID="109" v:groupContext="shape" transform="translate(432,-302.4)">
+			<title>Robust_Connection</title>
+			<rect x="0" y="452.88" width="102.24" height="50.4" class="st4"/>
+		</g>
+		<g id="shape110-56" v:mID="110" v:groupContext="shape" transform="translate(434.88,-303.84)">
+			<title>Robust_Connection_Text</title>
+			<desc>量化鲁棒的 起点连接</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="48.24" cy="479.52" width="96.48" height="47.52"/>
+			<rect x="0" y="455.76" width="96.48" height="47.52" class="st5"/>
+			<text x="21.99" y="476.37" class="st6" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>量化鲁棒的<v:newlineChar/><tspan
+						x="27.24" dy="1.2em" class="st9">起点连接</tspan></text>		</g>
+		<g id="shape111-60" v:mID="111" v:groupContext="shape" transform="translate(552.24,-302.4)">
+			<title>Mechanics_Prediction</title>
+			<rect x="0" y="452.88" width="118.8" height="50.4" class="st4"/>
+		</g>
+		<g id="shape112-62" v:mID="112" v:groupContext="shape" transform="translate(555.12,-303.84)">
+			<title>Mechanics_Prediction_Text</title>
+			<desc>轮载与侧滑预测 及速度搜索</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="56.52" cy="479.52" width="113.04" height="47.52"/>
+			<rect x="0" y="455.76" width="113.04" height="47.52" class="st5"/>
+			<text x="19.77" y="476.37" class="st6" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>轮载与侧滑预测<v:newlineChar/><tspan
+						x="30.27" dy="1.2em" class="st9">及速度搜索</tspan></text>		</g>
+		<g id="shape113-66" v:mID="113" v:groupContext="shape" transform="translate(689.04,-302.4)">
+			<title>Model_Validity</title>
+			<rect x="0" y="452.88" width="113.04" height="50.4" class="st4"/>
+		</g>
+		<g id="shape114-68" v:mID="114" v:groupContext="shape" transform="translate(691.92,-303.84)">
+			<title>Model_Validity_Text</title>
+			<desc>不确定性与 适用域验证</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="53.64" cy="479.52" width="107.28" height="47.52"/>
+			<rect x="0" y="455.76" width="107.28" height="47.52" class="st5"/>
+			<text x="27.39" y="476.37" class="st6" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>不确定性与<v:newlineChar/><tspan
+						x="27.39" dy="1.2em" class="st9">适用域验证</tspan></text>		</g>
+		<g id="shape117-72" v:mID="117" v:groupContext="shape" transform="translate(552.24,-257.04)">
+			<title>Verified_Action</title>
+			<rect x="0" y="470.16" width="159.12" height="33.12" class="st10"/>
+		</g>
+		<g id="shape118-74" v:mID="118" v:groupContext="shape" transform="translate(555.12,-258.48)">
+			<title>Verified_Action_Text</title>
+			<desc>已验证的路线与速度 轮载/侧滑预测边界</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="76.68" cy="488.16" width="153.36" height="30.24"/>
+			<rect x="0" y="473.04" width="153.36" height="30.24" class="st5"/>
+			<text x="29.43" y="485.01" class="st6" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>已验证的路线与速度<v:newlineChar/><tspan
+						x="32.06" dy="1.2em" class="st9">轮载</tspan>/侧滑预测边界</text>		</g>
+		<g id="shape119-78" v:mID="119" v:groupContext="shape" transform="translate(34.56,-228.96)">
+			<title>Loop_Title_White</title>
+			<rect x="0" y="481.68" width="201.6" height="21.6" class="st1"/>
+		</g>
+		<g id="shape120-80" v:mID="120" v:groupContext="shape" transform="translate(38.16,-229.68)">
+			<title>Loop_Title</title>
+			<desc>3 执行反馈与恢复</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="97.2" cy="493.2" width="194.4" height="20.16"/>
+			<rect x="0" y="483.12" width="194.4" height="20.16" class="st5"/>
+			<text x="46.2" y="496.8" class="st8" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>3  执行反馈与恢复</text>		</g>
+		<g id="shape138-83" v:mID="138" v:groupContext="shape" transform="translate(36,-43.2)">
+			<title>Plant_Caption</title>
+			<desc>MuJoCo 移动操作平台</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="102.24" cy="495.36" width="204.48" height="15.84"/>
+			<rect x="0" y="487.44" width="204.48" height="15.84" class="st5"/>
+			<text x="59.49" y="498.06" class="st7" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>MuJoCo 移动操作平台</text>		</g>
+		<g id="shape139-86" v:mID="139" v:groupContext="shape" transform="translate(198,-149.76)">
+			<title>Action_Execution</title>
+			<rect x="0" y="452.88" width="111.6" height="50.4" class="st4"/>
+		</g>
+		<g id="shape140-88" v:mID="140" v:groupContext="shape" transform="translate(200.88,-151.2)">
+			<title>Action_Execution_Text</title>
+			<desc>执行动作 导航·抓取/试抬 运输·放置</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="52.92" cy="479.52" width="105.84" height="47.52"/>
+			<rect x="0" y="455.76" width="105.84" height="47.52" class="st5"/>
+			<text x="31.92" y="470.07" class="st6" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>执行动作<v:newlineChar/><tspan
+						x="13.55" dy="1.2em" class="st9">导航</tspan>·抓取/试抬<v:newlineChar/><tspan x="26.67" dy="1.2em" class="st9">运输</tspan>·放置</text>		</g>
+		<g id="shape141-93" v:mID="141" v:groupContext="shape" transform="translate(358.56,-133.2)">
+			<title>Feedback_Packet</title>
+			<rect x="0" y="431.28" width="138.96" height="72" class="st4"/>
+		</g>
+		<g id="shape142-95" v:mID="142" v:groupContext="shape" transform="translate(358.56,-182.88)">
+			<title>Feedback_Packet_Header</title>
+			<rect x="0" y="480.96" width="138.96" height="22.32" class="st11"/>
+		</g>
+		<g id="shape143-97" v:mID="143" v:groupContext="shape" transform="translate(362.88,-184.32)">
+			<title>Feedback_Header</title>
+			<desc>在线监测与验证</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="65.16" cy="493.56" width="130.32" height="19.44"/>
+			<rect x="0" y="483.84" width="130.32" height="19.44" class="st5"/>
+			<text x="28.41" y="496.71" class="st6" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>在线监测与验证</text>		</g>
+		<g id="shape144-100" v:mID="144" v:groupContext="shape" transform="translate(364.32,-136.08)">
+			<title>Feedback_Contents</title>
+			<desc>轮载/侧滑与预测比较 接触·载荷·观测有效性 抓取/到位/放置结果</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="63.72" cy="481.32" width="127.44" height="43.92"/>
+			<rect x="0" y="459.36" width="127.44" height="43.92" class="st5"/>
+			<text x="13.85" y="471.87" class="st6" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>轮载/侧滑与预测比较<v:newlineChar/><tspan
+						x="5.97" dy="1.2em" class="st9">接触</tspan>·载荷·观测有效性<v:newlineChar/><tspan x="16.47" dy="1.2em" class="st9">抓取</tspan>/到位/放置结果</text>		</g>
+		<g id="shape145-105" v:mID="145" v:groupContext="shape" transform="translate(537.84,-125.28)">
+			<title>Verification_Diamond</title>
+			<path d="M59.76 415.44 L118.8 459.36 L59.76 503.28 L0 459.36 L59.76 415.44 Z" class="st4"/>
+		</g>
+		<g id="shape146-107" v:mID="146" v:groupContext="shape" transform="translate(559.44,-146.88)">
+			<title>Verification_Diamond_Text</title>
+			<desc>搬运完成且 状态有效</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="38.16" cy="479.52" width="76.33" height="47.52"/>
+			<rect x="0" y="455.76" width="76.32" height="47.52" class="st5"/>
+			<text x="11.91" y="476.37" class="st6" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>搬运完成且<v:newlineChar/><tspan
+						x="11.91" dy="1.2em" class="st9">状态有效</tspan>？</text>		</g>
+		<g id="shape147-111" v:mID="147" v:groupContext="shape" transform="translate(664.56,-177.12)">
+			<title>Yes_Label</title>
+			<desc>是</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="14.4" cy="495" width="28.8" height="16.56"/>
+			<rect x="0" y="486.72" width="28.8" height="16.56" class="st5"/>
+			<text x="9.9" y="497.7" class="st7" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>是</text>		</g>
+		<g id="shape148-114" v:mID="148" v:groupContext="shape" transform="translate(567.36,-101.52)">
+			<title>No_Label</title>
+			<desc>否</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="10.8" cy="496.8" width="21.6" height="12.96"/>
+			<rect x="0" y="490.32" width="21.6" height="12.96" class="st5"/>
+			<text x="6.3" y="499.5" class="st7" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>否</text>		</g>
+		<g id="shape149-117" v:mID="149" v:groupContext="shape" transform="translate(707.04,-146.88)">
+			<title>Next_Target_Complete</title>
+			<rect x="0" y="452.88" width="99.36" height="50.4" class="st4"/>
+		</g>
+		<g id="shape150-119" v:mID="150" v:groupContext="shape" transform="translate(709.92,-148.32)">
+			<title>Next_Target_Complete_Text</title>
+			<desc>标记目标完成 刷新场景</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="46.8" cy="479.52" width="93.6" height="47.52"/>
+			<rect x="0" y="455.76" width="93.6" height="47.52" class="st5"/>
+			<text x="15.3" y="476.37" class="st6" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>标记目标完成<v:newlineChar/><tspan
+						x="25.8" dy="1.2em" class="st9">刷新场景</tspan></text>		</g>
+		<g id="shape151-123" v:mID="151" v:groupContext="shape" transform="translate(529.2,-55.44)">
+			<title>Bounded_Recovery</title>
+			<rect x="0" y="458.64" width="144" height="44.64" class="st12"/>
+		</g>
+		<g id="shape152-125" v:mID="152" v:groupContext="shape" transform="translate(532.08,-56.88)">
+			<title>Bounded_Recovery_Text</title>
+			<desc>停车与有界恢复 换路/停车位/落点 复观/重抓</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="69.12" cy="482.4" width="138.24" height="41.76"/>
+			<rect x="0" y="461.52" width="138.24" height="41.76" class="st5"/>
+			<text x="32.37" y="472.95" class="st6" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>停车与有界恢复<v:newlineChar/><tspan
+						x="27.12" dy="1.2em" class="st9">换路</tspan>/停车位/落点<v:newlineChar/><tspan x="45.49" dy="1.2em" class="st9">复观</tspan>/重抓</text>		</g>
+		<g id="shape153-130" v:mID="153" v:groupContext="shape" transform="translate(374.4,-55.44)">
+			<title>State_Constraint_Update</title>
+			<rect x="0" y="458.64" width="109.44" height="44.64" class="st10"/>
+		</g>
+		<g id="shape154-132" v:mID="154" v:groupContext="shape" transform="translate(377.28,-56.88)">
+			<title>State_Constraint_Update_Text</title>
+			<desc>更新状态与约束 保留反馈限速</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="51.84" cy="482.4" width="103.68" height="41.76"/>
+			<rect x="0" y="461.52" width="103.68" height="41.76" class="st5"/>
+			<text x="15.09" y="479.25" class="st6" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>更新状态与约束<v:newlineChar/><tspan
+						x="20.34" dy="1.2em" class="st9">保留反馈限速</tspan></text>		</g>
+		<g id="shape155-136" v:mID="155" v:groupContext="shape" transform="translate(722.88,-61.2)">
+			<title>Safe_Stop</title>
+			<rect x="0" y="470.16" width="75.6" height="33.12" class="st4"/>
+		</g>
+		<g id="shape156-138" v:mID="156" v:groupContext="shape" transform="translate(725.76,-62.64)">
+			<title>Safe_Stop_Text</title>
+			<desc>安全停止 记录原因</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="34.92" cy="488.16" width="69.84" height="30.24"/>
+			<rect x="0" y="473.04" width="69.84" height="30.24" class="st5"/>
+			<text x="13.92" y="485.01" class="st6" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>安全停止<v:newlineChar/><tspan
+						x="13.92" dy="1.2em" class="st9">记录原因</tspan></text>		</g>
+		<g id="shape157-142" v:mID="157" v:groupContext="shape" transform="translate(673.92,-82.08)">
+			<title>Exhausted_Label</title>
+			<desc>重试 耗尽</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="10.08" cy="491.04" width="20.17" height="24.48"/>
+			<rect x="0" y="478.8" width="20.16" height="24.48" class="st5"/>
+			<text x="1.58" y="488.49" class="st13" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>重试<v:newlineChar/><tspan
+						x="1.58" dy="1.2em" class="st9">耗尽</tspan></text>		</g>
+		<g id="shape158-146" v:mID="158" v:groupContext="shape" transform="translate(32.4,-16.56)">
+			<title>Version_Footnote</title>
+			<desc>版本关系U-B4.4 力学模型 → U-B4.9 完整闭环 → U-B4.9-R1 软件发布。</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="395.28" cy="496.8" width="790.56" height="12.96"/>
+			<rect x="0" y="490.32" width="790.56" height="12.96" class="st5"/>
+			<text x="242.28" y="499.5" class="st7" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>版本关系：U-B4.4 力学模型 → U-B4.9 完整闭环 → U-B4.9-R1 软件发布。</text>		</g>
+		<g id="shape159-149" v:mID="159" v:groupContext="shape" transform="translate(32.4,-2.88)">
+			<title>Scope_Footnote</title>
+			<desc>验证条件MuJoCo 实测反馈真值降级观测试抬后辅助运输。</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="395.28" cy="497.52" width="790.56" height="11.52"/>
+			<rect x="0" y="491.76" width="790.56" height="11.52" class="st5"/>
+			<text x="274.15" y="500.07" class="st13" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>验证条件：MuJoCo 实测反馈；真值降级观测；试抬后辅助运输。</text>		</g>
+		<g id="shape160-152" v:mID="160" v:groupContext="shape" transform="translate(25.92,-467.28)">
+			<title>Refined_Overall_Title</title>
+			<desc>Proposed U-B4</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="84.24" cy="492.48" width="168.48" height="21.6"/>
+			<rect x="0" y="481.68" width="168.48" height="21.6" class="st5"/>
+			<text x="32.24" y="497.28" class="st14" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>Proposed U-B4</text>		</g>
+		<g id="shape161-155" v:mID="161" v:groupContext="shape" transform="translate(25.92,-448.56)">
+			<title>Refined_Overall_Subtitle</title>
+			<desc>任务条件下的移动操作</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="84.6" cy="496.08" width="169.2" height="14.4"/>
+			<rect x="0" y="488.88" width="169.2" height="14.4" class="st5"/>
+			<text x="39.6" y="498.78" class="st7" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>任务条件下的移动操作</text>		</g>
+		<g id="shape162-158" v:mID="162" v:groupContext="shape" transform="translate(25.92,-429.12)">
+			<title>Refined_Input_Stage</title>
+			<desc>1 任务与状态输入</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="79.92" cy="495" width="159.84" height="16.56"/>
+			<rect x="0" y="486.72" width="159.84" height="16.56" class="st5"/>
+			<text x="28.92" y="498.6" class="st8" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>1  任务与状态输入</text>		</g>
+		<g id="shape163-161" v:mID="163" v:groupContext="shape" transform="translate(115.2,-388.656)">
+			<title>Input_Icon_0_Speech</title>
+			<path d="M0 467.86 L37.15 467.86 L37.15 493.78 L19.01 493.78 L9.5 503.28 L9.5 493.78 L0 493.78 L0 467.86 Z"
+					class="st15"/>
+		</g>
+		<g id="shape164-163" v:mID="164" v:groupContext="shape" transform="translate(122.285,-409.997)">
+			<title>Input_Icon_0_Dot0.1</title>
+			<ellipse cx="1.5552" cy="501.725" rx="1.5552" ry="1.5552" class="st16"/>
+		</g>
+		<g id="shape165-165" v:mID="165" v:groupContext="shape" transform="translate(131.789,-409.997)">
+			<title>Input_Icon_0_Dot0.21</title>
+			<ellipse cx="1.5552" cy="501.725" rx="1.5552" ry="1.5552" class="st16"/>
+		</g>
+		<g id="shape166-167" v:mID="166" v:groupContext="shape" transform="translate(141.293,-409.997)">
+			<title>Input_Icon_0_Dot0.32</title>
+			<ellipse cx="1.5552" cy="501.725" rx="1.5552" ry="1.5552" class="st16"/>
+		</g>
+		<g id="shape167-169" v:mID="167" v:groupContext="shape" transform="translate(96.48,-406.8)">
+			<title>Input_Link_0</title>
+			<path d="M-0 503.28 L18.72 503.28" class="st17"/>
+		</g>
+		<g id="shape168-172" v:mID="168" v:groupContext="shape" transform="translate(152.64,-406.8)">
+			<title>Evidence_Link_0</title>
+			<path d="M0 503.28 L20.16 503.28" class="st17"/>
+		</g>
+		<g id="shape169-175" v:mID="169" v:groupContext="shape" transform="translate(115.2,-352.512)">
+			<title>Input_Icon_1_Map</title>
+			<rect x="0" y="471.312" width="37.152" height="31.968" class="st15"/>
+		</g>
+		<g id="shape170-177" v:mID="170" v:groupContext="shape" transform="translate(120.384,-359.424)">
+			<title>Input_Icon_1_Route</title>
+			<path d="M0 503.28 L9.5 503.28 L9.5 486.86 L25.06 486.86" class="st18"/>
+		</g>
+		<g id="shape171-180" v:mID="171" v:groupContext="shape" transform="translate(137.664,-358.56)">
+			<title>Input_Icon_1_Obstacle</title>
+			<rect x="0" y="496.368" width="8.64" height="6.912" class="st19"/>
+		</g>
+		<g id="shape172-182" v:mID="172" v:groupContext="shape" transform="translate(143.107,-373.507)">
+			<title>Input_Icon_1_Target</title>
+			<ellipse cx="2.3328" cy="500.947" rx="2.3328" ry="2.3328" class="st20"/>
+		</g>
+		<g id="shape173-184" v:mID="173" v:groupContext="shape" transform="translate(118.224,-357.264)">
+			<title>Input_Icon_1_Start</title>
+			<ellipse cx="2.16" cy="501.12" rx="2.16" ry="2.16" class="st21"/>
+		</g>
+		<g id="shape174-186" v:mID="174" v:groupContext="shape" transform="translate(96.48,-367.2)">
+			<title>Input_Link_1</title>
+			<path d="M-0 503.28 L18.72 503.28" class="st17"/>
+		</g>
+		<g id="shape175-189" v:mID="175" v:groupContext="shape" transform="translate(152.64,-367.2)">
+			<title>Evidence_Link_1</title>
+			<path d="M0 503.28 L20.16 503.28" class="st17"/>
+		</g>
+		<g id="shape176-192" v:mID="176" v:groupContext="shape" transform="translate(116.496,-314.208)">
+			<title>Input_Icon_2_Base</title>
+			<rect x="0" y="497.664" width="12.096" height="5.616" class="st21"/>
+		</g>
+		<g id="shape177-194" v:mID="177" v:groupContext="shape" transform="translate(122.112,-319.824)">
+			<title>Input_Icon_2_Arm</title>
+			<path d="M0 503.28 L4.32 483.84 L18.14 490.32 L22.46 497.23" class="st22"/>
+		</g>
+		<g id="shape178-197" v:mID="178" v:groupContext="shape" transform="translate(123.408,-336.24)">
+			<title>Input_Icon_2_Joint</title>
+			<ellipse cx="3.024" cy="500.256" rx="3.024" ry="3.024" class="st21"/>
+		</g>
+		<g id="shape179-199" v:mID="179" v:groupContext="shape" transform="translate(140.256,-323.712)">
+			<title>Input_Icon_2_Palm</title>
+			<rect x="0" y="500.256" width="8.64" height="3.024" class="st23"/>
+		</g>
+		<g id="shape180-201" v:mID="180" v:groupContext="shape" transform="translate(140.256,-316.368)">
+			<title>Input_Icon_2_Fingers</title>
+			<path d="M0 495.94 L0 503.28 L8.64 503.28 L8.64 495.94" class="st24"/>
+		</g>
+		<g id="shape181-204" v:mID="181" v:groupContext="shape" transform="translate(142.157,-317.664)">
+			<title>Input_Icon_2_Load</title>
+			<rect x="0" y="498.528" width="4.752" height="4.752" class="st25"/>
+		</g>
+		<g id="shape182-206" v:mID="182" v:groupContext="shape" transform="translate(96.48,-327.6)">
+			<title>Input_Link_2</title>
+			<path d="M-0 503.28 L18.72 503.28" class="st17"/>
+		</g>
+		<g id="shape183-209" v:mID="183" v:groupContext="shape" transform="translate(152.64,-327.6)">
+			<title>Evidence_Link_2</title>
+			<path d="M0 503.28 L20.16 503.28" class="st17"/>
+		</g>
+		<g id="shape184-212" v:mID="184" v:groupContext="shape" transform="translate(121.68,-279.792)">
+			<title>Input_Icon_3_Tire</title>
+			<ellipse cx="11.664" cy="491.616" rx="11.664" ry="11.664" class="st26"/>
+		</g>
+		<g id="shape185-214" v:mID="185" v:groupContext="shape" transform="translate(129.024,-287.136)">
+			<title>Input_Icon_3_Hub</title>
+			<ellipse cx="4.32" cy="498.96" rx="4.32" ry="4.32" class="st21"/>
+		</g>
+		<g id="shape186-216" v:mID="186" v:groupContext="shape" transform="translate(115.2,-276.768)">
+			<title>Input_Icon_3_Ground</title>
+			<path d="M-0 503.28 L37.15 503.28" class="st24"/>
+		</g>
+		<g id="shape187-219" v:mID="187" v:groupContext="shape" transform="translate(-369.936,233.424) rotate(-90)">
+			<title>Input_Icon_3_Normal</title>
+			<path d="M0 503.28 L5.37 503.28" class="st27"/>
+		</g>
+		<g id="shape188-225" v:mID="188" v:groupContext="shape" transform="translate(115.2,-272.88)">
+			<title>Input_Icon_3_Hatch0.035</title>
+			<path d="M3.02 499.39 L-0 503.28" class="st29"/>
+		</g>
+		<g id="shape189-228" v:mID="189" v:groupContext="shape" transform="translate(122.976,-272.88)">
+			<title>Input_Icon_3_Hatch0.125</title>
+			<path d="M3.02 499.39 L-0 503.28" class="st29"/>
+		</g>
+		<g id="shape190-231" v:mID="190" v:groupContext="shape" transform="translate(138.528,-272.88)">
+			<title>Input_Icon_3_Hatch0.305</title>
+			<path d="M3.02 499.39 L-0 503.28" class="st29"/>
+		</g>
+		<g id="shape191-234" v:mID="191" v:groupContext="shape" transform="translate(146.304,-272.88)">
+			<title>Input_Icon_3_Hatch0.395</title>
+			<path d="M3.02 499.39 L-0 503.28" class="st29"/>
+		</g>
+		<g id="shape192-237" v:mID="192" v:groupContext="shape" transform="translate(96.48,-288)">
+			<title>Input_Link_3</title>
+			<path d="M-0 503.28 L18.72 503.28" class="st17"/>
+		</g>
+		<g id="shape193-240" v:mID="193" v:groupContext="shape" transform="translate(152.64,-288)">
+			<title>Evidence_Link_3</title>
+			<path d="M0 503.28 L20.16 503.28" class="st17"/>
+		</g>
+		<g id="shape194-243" v:mID="194" v:groupContext="shape" transform="translate(172.8,-288)">
+			<title>Evidence_Aggregator</title>
+			<path d="M0 384.48 L0 503.28" class="st17"/>
+		</g>
+		<g id="shape196-246" v:mID="196" v:groupContext="shape" transform="translate(686.16,-450.288)">
+			<title>Released_Software_Checklist</title>
+			<rect x="0" y="461.808" width="32.832" height="41.472" class="st15"/>
+		</g>
+		<g id="shape197-248" v:mID="197" v:groupContext="shape" transform="translate(691.344,-480.96)">
+			<title>Released_Software_Tick0</title>
+			<path d="M0 501.12 L2.59 503.28 L6.91 498.1" class="st18"/>
+		</g>
+		<g id="shape198-251" v:mID="198" v:groupContext="shape" transform="translate(701.712,-483.12)">
+			<title>Released_Software_Rule0</title>
+			<path d="M-0 503.28 L12.1 503.28" class="st30"/>
+		</g>
+		<g id="shape199-254" v:mID="199" v:groupContext="shape" transform="translate(691.344,-470.592)">
+			<title>Released_Software_Tick1</title>
+			<path d="M0 501.12 L2.59 503.28 L6.91 498.1" class="st18"/>
+		</g>
+		<g id="shape200-257" v:mID="200" v:groupContext="shape" transform="translate(701.712,-472.752)">
+			<title>Released_Software_Rule1</title>
+			<path d="M-0 503.28 L12.1 503.28" class="st30"/>
+		</g>
+		<g id="shape201-260" v:mID="201" v:groupContext="shape" transform="translate(691.344,-460.224)">
+			<title>Released_Software_Tick2</title>
+			<path d="M0 501.12 L2.59 503.28 L6.91 498.1" class="st18"/>
+		</g>
+		<g id="shape202-263" v:mID="202" v:groupContext="shape" transform="translate(701.712,-462.384)">
+			<title>Released_Software_Rule2</title>
+			<path d="M-0 503.28 L12.1 503.28" class="st30"/>
+		</g>
+		<g id="shape203-266" v:mID="203" v:groupContext="shape" transform="translate(727.2,-470.88)">
+			<title>Released_Software_Name</title>
+			<desc>U-B4.9-R1</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="46.8" cy="494.28" width="93.6" height="18"/>
+			<rect x="0" y="485.28" width="93.6" height="18" class="st5"/>
+			<text x="22.05" y="497.58" class="st31" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>U-B4.9-R1</text>		</g>
+		<g id="shape204-269" v:mID="204" v:groupContext="shape" transform="translate(725.04,-452.88)">
+			<title>Released_Software_Description</title>
+			<desc>软件冻结与复现材料</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="50.4" cy="496.08" width="100.8" height="14.4"/>
+			<rect x="0" y="488.88" width="100.8" height="14.4" class="st5"/>
+			<text x="9.9" y="498.78" class="st7" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>软件冻结与复现材料</text>		</g>
+		<g id="shape205-272" v:mID="205" v:groupContext="shape" transform="translate(370.8,-482.4)">
+			<title>Mechanics_Model_Top</title>
+			<path d="M0 492.48 L104.4 492.48 L115.2 503.28 L10.8 503.28 L0 492.48 Z" class="st32"/>
+		</g>
+		<g id="shape206-274" v:mID="206" v:groupContext="shape" transform="translate(370.8,-441.36)">
+			<title>Mechanics_Model_Side</title>
+			<path d="M0 451.44 L10.8 462.24 L10.8 503.28 L0 492.48 L0 451.44 Z" class="st33"/>
+		</g>
+		<g id="shape207-276" v:mID="207" v:groupContext="shape" transform="translate(381.6,-441.36)">
+			<title>Mechanics_Model_Front</title>
+			<rect x="0" y="462.24" width="104.4" height="41.04" class="st34"/>
+		</g>
+		<g id="shape208-278" v:mID="208" v:groupContext="shape" transform="translate(383.04,-442.8)">
+			<title>Mechanics_Model_Label</title>
+			<desc>U-B4.4 力学核心</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="50.76" cy="484.2" width="101.52" height="38.16"/>
+			<rect x="0" y="465.12" width="101.52" height="38.16" class="st5"/>
+			<text x="35.01" y="481.05" class="st6" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>U-B4.4<v:newlineChar/><tspan
+						x="29.76" dy="1.2em" class="st9">力学核心</tspan></text>		</g>
+		<g id="shape209-282" v:mID="209" v:groupContext="shape" transform="translate(358.56,-426.24)">
+			<title>Mechanics_Model_Caption</title>
+			<desc>经标定的轮载—侧滑边界</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="65.88" cy="497.16" width="131.76" height="12.24"/>
+			<rect x="0" y="491.04" width="131.76" height="12.24" class="st5"/>
+			<text x="16.38" y="499.86" class="st7" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>经标定的轮载—侧滑边界</text>		</g>
+		<g id="shape210-285" v:mID="210" v:groupContext="shape" transform="translate(172.8,-327.6)">
+			<title>Evidence_To_Candidate</title>
+			<path d="M0 503.28 L12.7 503.28" class="st35"/>
+		</g>
+		<g id="shape211-291" v:mID="211" v:groupContext="shape" transform="translate(298.8,-327.6)">
+			<title>Candidate_To_Geometry</title>
+			<path d="M0 503.28 L12.7 503.28" class="st35"/>
+		</g>
+		<g id="shape212-296" v:mID="212" v:groupContext="shape" transform="translate(414,-327.6)">
+			<title>Geometry_To_Connection</title>
+			<path d="M0 503.28 L12.7 503.28" class="st35"/>
+		</g>
+		<g id="shape213-301" v:mID="213" v:groupContext="shape" transform="translate(534.24,-327.6)">
+			<title>Connection_To_Prediction</title>
+			<path d="M0 503.28 L12.7 503.28" class="st35"/>
+		</g>
+		<g id="shape214-306" v:mID="214" v:groupContext="shape" transform="translate(671.04,-327.6)">
+			<title>Prediction_To_Bounds</title>
+			<path d="M0 503.28 L12.7 503.28" class="st35"/>
+		</g>
+		<g id="shape215-311" v:mID="215" v:groupContext="shape" transform="translate(745.56,-273.6)">
+			<title>Bounds_To_Action_Route</title>
+			<path d="M0 474.48 L0 503.28" class="st17"/>
+		</g>
+		<g id="shape216-314" v:mID="216" v:groupContext="shape" transform="translate(745.56,732.96) rotate(180)">
+			<title>Bounds_To_Action</title>
+			<path d="M0 503.28 L28.9 503.28" class="st35"/>
+		</g>
+		<g id="shape217-319" v:mID="217" v:groupContext="shape" transform="translate(486,-424.08)">
+			<title>Mechanics_Model_Link_Route</title>
+			<path d="M0 460.08 L14.4 460.08 L14.4 503.28 L125.64 503.28" class="st17"/>
+		</g>
+		<g id="shape218-322" v:mID="218" v:groupContext="shape" transform="translate(1114.92,79.2) rotate(90)">
+			<title>Mechanics_Model_Link</title>
+			<path d="M0 503.28 L65.98 503.28" class="st35"/>
+		</g>
+		<g id="shape219-327" v:mID="219" v:groupContext="shape" transform="translate(617.4,-327.6)">
+			<title>Rejected_Candidate_Return_Right</title>
+			<path d="M184.68 503.28 L199.8 503.28 L199.8 460.08 L0 460.08" class="st17"/>
+		</g>
+		<g id="shape220-330" v:mID="220" v:groupContext="shape" transform="translate(617.4,630) rotate(180)">
+			<title>Rejected_Candidate_Crossing_Bridge</title>
+			<path d="M0 497.52 A5.76 5.76 -180 1 0 11.52 497.52" class="st17"/>
+		</g>
+		<g id="shape221-333" v:mID="221" v:groupContext="shape" transform="translate(244.8,-370.8)">
+			<title>Rejected_Candidate_Return_Left_Route</title>
+			<path d="M361.08 503.28 L-0 503.28" class="st17"/>
+		</g>
+		<g id="shape222-336" v:mID="222" v:groupContext="shape" transform="translate(748.08,132.48) rotate(90)">
+			<title>Rejected_Candidate_Return_Left</title>
+			<path d="M0 503.28 L12.7 503.28" class="st35"/>
+		</g>
+		<g id="shape224-341" v:mID="224" v:groupContext="shape" transform="translate(815.904,-369.504)">
+			<title>Candidate_Return_Junction</title>
+			<ellipse cx="1.296" cy="501.984" rx="1.296" ry="1.296" class="st37"/>
+		</g>
+		<g id="shape228-343" v:mID="228" v:groupContext="shape" transform="translate(497.52,-169.2)">
+			<title>Feedback_To_Decision</title>
+			<path d="M0 503.28 L35.02 503.28" class="st35"/>
+		</g>
+		<g id="shape230-348" v:mID="230" v:groupContext="shape" transform="translate(1100.88,378) rotate(90)">
+			<title>Decision_No_To_Recovery</title>
+			<path d="M0 503.28 L19.9 503.28" class="st35"/>
+		</g>
+		<g id="shape241-353" v:mID="241" v:groupContext="shape" transform="translate(518.4,-441.36)">
+			<title>Model_Curve_Thumbnail</title>
+			<rect x="0" y="451.44" width="111.6" height="51.84" class="st38"/>
+		</g>
+		<g id="shape242-355" v:mID="242" v:groupContext="shape" transform="translate(527.04,-449.28)">
+			<title>Load_Axes</title>
+			<path d="M0 473.04 L0 503.28 L38.16 503.28" class="st39"/>
+		</g>
+		<g id="shape243-358" v:mID="243" v:groupContext="shape" transform="translate(527.76,-451.44)">
+			<title>Load_Curve</title>
+			<path d="M0 481.68 L10.08 484.56 L20.88 489.6 L36 503.28" class="st40"/>
+		</g>
+		<g id="shape244-361" v:mID="244" v:groupContext="shape" transform="translate(578.16,-449.28)">
+			<title>Slip_Axes</title>
+			<path d="M0 473.04 L0 503.28 L41.04 503.28" class="st39"/>
+		</g>
+		<g id="shape245-364" v:mID="245" v:groupContext="shape" transform="translate(578.88,-451.44)">
+			<title>Slip_Curve</title>
+			<path d="M0 503.28 L12.96 501.12 L25.92 491.04 L39.6 478.08" class="st41"/>
+		</g>
+		<g id="shape246-367" v:mID="246" v:groupContext="shape" transform="translate(534.96,-480.24)">
+			<title>Load_Curve_Label</title>
+			<desc>轮载</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="12.6" cy="497.52" width="25.2" height="11.52"/>
+			<rect x="0" y="491.76" width="25.2" height="11.52" class="st5"/>
+			<text x="4.1" y="500.07" class="st13" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>轮载</text>		</g>
+		<g id="shape247-370" v:mID="247" v:groupContext="shape" transform="translate(586.8,-480.24)">
+			<title>Slip_Curve_Label</title>
+			<desc>侧滑</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="12.6" cy="497.52" width="25.2" height="11.52"/>
+			<rect x="0" y="491.76" width="25.2" height="11.52" class="st5"/>
+			<text x="4.1" y="500.07" class="st13" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>侧滑</text>		</g>
+		<g id="shape248-373" v:mID="248" v:groupContext="shape" transform="translate(511.2,-426.24)">
+			<title>Model_Curve_Schematic_Label</title>
+			<desc>模型响应示意</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="63" cy="497.16" width="126" height="12.24"/>
+			<rect x="0" y="491.04" width="126" height="12.24" class="st5"/>
+			<text x="36" y="499.86" class="st7" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>模型响应示意</text>		</g>
+		<g id="shape249-376" v:mID="249" v:groupContext="shape" transform="translate(30.7015,-65.1331)">
+			<title>Robot_Ground</title>
+			<path d="M32.01 503.28 L209.61 483.3 L177.6 456.12 L0 476.1 L32.01 503.28 Z" class="st42"/>
+		</g>
+		<g id="shape250-378" v:mID="250" v:groupContext="shape" transform="translate(47.1116,-89.4229)">
+			<title>Robot_Far_Rear_Tread</title>
+			<path d="M0 492.56 L0.11 491.12 L0.44 489.7 L0.98 488.33 L1.71 487.03 L2.63 485.84 L3.7 484.8 L4.89 483.92 L6.19 483.23
+						 L7.56 482.74 L8.96 482.47 L10.37 482.43 L11.73 482.61 L13.03 483.01 L14.23 483.61 L15.3 484.42 L18.38 487.03
+						 L19.3 488.01 L20.03 489.14 L20.57 490.4 L20.9 491.75 L21.01 493.15 L20.9 494.58 L20.57 496.01 L20.03 497.38
+						 L19.3 498.68 L18.38 499.86 L17.31 500.91 L16.11 501.79 L14.81 502.48 L13.45 502.96 L12.04 503.23 L10.64
+						 503.28 L9.27 503.1 L7.97 502.7 L6.77 502.09 L5.7 501.29 L2.63 498.68 L1.71 497.7 L0.98 496.56 L0.44 495.31
+						 L0.11 493.96 L0 492.56 Z" class="st43"/>
+		</g>
+		<g id="shape251-380" v:mID="251" v:groupContext="shape" transform="translate(50.1898,-89.4229)">
+			<title>Robot_Far_Rear_Sidewall</title>
+			<path d="M17.93 493.15 L17.82 491.75 L17.49 490.4 L16.95 489.14 L16.22 488.01 L15.3 487.03 L14.23 486.23 L13.03 485.62
+						 L11.73 485.22 L10.37 485.04 L8.96 485.09 L7.56 485.36 L6.19 485.84 L4.89 486.53 L3.7 487.41 L2.63 488.46
+						 L1.71 489.64 L0.98 490.94 L0.44 492.32 L0.11 493.74 L0 495.17 L0.11 496.58 L0.44 497.92 L0.98 499.18 L1.71
+						 500.31 L2.63 501.29 L3.7 502.09 L4.89 502.7 L6.19 503.1 L7.56 503.28 L8.96 503.23 L10.37 502.96 L11.73 502.48
+						 L13.03 501.79 L14.23 500.91 L15.3 499.86 L16.22 498.68 L16.95 497.38 L17.49 496.01 L17.82 494.58 L17.93
+						 493.15 Z" class="st44"/>
+		</g>
+		<g id="shape252-382" v:mID="252" v:groupContext="shape" transform="translate(52.4503,-91.6074)">
+			<title>Robot_Far_Rear_SidewallRing</title>
+			<path d="M13.53 495.64 L13.45 494.57 L13.2 493.56 L12.79 492.61 L12.24 491.76 L11.55 491.02 L10.74 490.41 L9.84 489.95
+						 L8.86 489.65 L7.82 489.52 L6.77 489.55 L5.71 489.75 L4.68 490.12 L3.69 490.64 L2.79 491.31 L1.98 492.09
+						 L1.29 492.99 L0.74 493.97 L0.33 495.01 L0.08 496.08 L0 497.16 L0.08 498.22 L0.33 499.24 L0.74 500.18 L1.29
+						 501.04 L1.98 501.78 L2.79 502.38 L3.69 502.84 L4.68 503.15 L5.71 503.28 L6.77 503.25 L7.82 503.04 L8.86
+						 502.67 L9.84 502.15 L10.74 501.49 L11.55 500.7 L12.24 499.81 L12.79 498.83 L13.2 497.79 L13.45 496.72 L13.53
+						 495.64 Z" class="st45"/>
+		</g>
+		<g id="shape253-384" v:mID="253" v:groupContext="shape" transform="translate(55.8332,-95.0486)">
+			<title>Robot_Far_Rear_Hub</title>
+			<path d="M6.77 499.46 L6.72 498.93 L6.6 498.42 L6.4 497.95 L6.12 497.52 L5.77 497.15 L5.37 496.85 L4.92 496.62 L4.43
+						 496.47 L3.91 496.4 L3.38 496.42 L2.85 496.52 L2.34 496.7 L1.85 496.96 L1.39 497.29 L0.99 497.69 L0.65 498.13
+						 L0.37 498.62 L0.17 499.14 L0.04 499.68 L0 500.22 L0.04 500.75 L0.17 501.26 L0.37 501.73 L0.65 502.16 L0.99
+						 502.53 L1.39 502.83 L1.85 503.06 L2.34 503.21 L2.85 503.28 L3.38 503.26 L3.91 503.16 L4.43 502.98 L4.92
+						 502.72 L5.37 502.39 L5.77 501.99 L6.12 501.54 L6.4 501.05 L6.6 500.53 L6.72 500 L6.77 499.46 Z"
+					class="st46"/>
+		</g>
+		<g id="shape254-386" v:mID="254" v:groupContext="shape" transform="translate(58.1976,-97.3575)">
+			<title>Robot_Far_Rear_AxleBolt</title>
+			<ellipse cx="1.08" cy="502.2" rx="1.08" ry="1.08" class="st47"/>
+		</g>
+		<g id="shape255-388" v:mID="255" v:groupContext="shape" transform="translate(54.5105,-95.1189)">
+			<title>Robot_FarCarrier_Rear_Left</title>
+			<path d="M1.48 503.28 L0 502.03 L0 486.96 L1.48 488.22 L1.48 503.28 Z" class="st48"/>
+		</g>
+		<g id="shape256-390" v:mID="256" v:groupContext="shape" transform="translate(55.988,-95.1189)">
+			<title>Robot_FarCarrier_Rear_Near</title>
+			<path d="M0 503.28 L8.8 502.29 L8.8 487.23 L0 488.22 L0 503.28 Z" class="st49"/>
+		</g>
+		<g id="shape257-392" v:mID="257" v:groupContext="shape" transform="translate(54.5105,-110.184)">
+			<title>Robot_FarCarrier_Rear_Top</title>
+			<path d="M1.48 503.28 L10.27 502.29 L8.8 501.04 L0 502.03 L1.48 503.28 Z" class="st50"/>
+		</g>
+		<g id="shape258-394" v:mID="258" v:groupContext="shape" transform="translate(101.238,-95.5107)">
+			<title>Robot_Far_Front_Tread</title>
+			<path d="M0 492.56 L0.11 491.12 L0.44 489.7 L0.98 488.33 L1.71 487.03 L2.63 485.84 L3.7 484.8 L4.89 483.92 L6.19 483.23
+						 L7.56 482.74 L8.96 482.47 L10.37 482.43 L11.73 482.61 L13.03 483.01 L14.23 483.61 L15.3 484.42 L18.38 487.03
+						 L19.3 488.01 L20.03 489.14 L20.57 490.4 L20.9 491.75 L21.01 493.15 L20.9 494.58 L20.57 496.01 L20.03 497.38
+						 L19.3 498.68 L18.38 499.86 L17.31 500.91 L16.11 501.79 L14.81 502.48 L13.45 502.96 L12.04 503.23 L10.64
+						 503.28 L9.27 503.1 L7.97 502.7 L6.77 502.09 L5.7 501.29 L2.63 498.68 L1.71 497.7 L0.98 496.56 L0.44 495.31
+						 L0.11 493.96 L0 492.56 Z" class="st43"/>
+		</g>
+		<g id="shape259-396" v:mID="259" v:groupContext="shape" transform="translate(104.316,-95.5107)">
+			<title>Robot_Far_Front_Sidewall</title>
+			<path d="M17.93 493.15 L17.82 491.75 L17.49 490.4 L16.95 489.14 L16.22 488.01 L15.3 487.03 L14.23 486.23 L13.03 485.62
+						 L11.73 485.22 L10.37 485.04 L8.96 485.09 L7.56 485.36 L6.19 485.84 L4.89 486.53 L3.7 487.41 L2.63 488.46
+						 L1.71 489.64 L0.98 490.94 L0.44 492.32 L0.11 493.74 L0 495.17 L0.11 496.58 L0.44 497.92 L0.98 499.18 L1.71
+						 500.31 L2.63 501.29 L3.7 502.09 L4.89 502.7 L6.19 503.1 L7.56 503.28 L8.96 503.23 L10.37 502.96 L11.73 502.48
+						 L13.03 501.79 L14.23 500.91 L15.3 499.86 L16.22 498.68 L16.95 497.38 L17.49 496.01 L17.82 494.58 L17.93
+						 493.15 Z" class="st44"/>
+		</g>
+		<g id="shape260-398" v:mID="260" v:groupContext="shape" transform="translate(106.577,-97.6952)">
+			<title>Robot_Far_Front_SidewallRing</title>
+			<path d="M13.53 495.64 L13.45 494.57 L13.2 493.56 L12.79 492.61 L12.24 491.76 L11.55 491.02 L10.74 490.41 L9.84 489.95
+						 L8.86 489.65 L7.82 489.52 L6.77 489.55 L5.71 489.75 L4.68 490.12 L3.69 490.64 L2.79 491.31 L1.98 492.09
+						 L1.29 492.99 L0.74 493.97 L0.33 495.01 L0.08 496.08 L0 497.16 L0.08 498.22 L0.33 499.24 L0.74 500.18 L1.29
+						 501.04 L1.98 501.78 L2.79 502.38 L3.69 502.84 L4.68 503.15 L5.71 503.28 L6.77 503.25 L7.82 503.04 L8.86
+						 502.67 L9.84 502.15 L10.74 501.49 L11.55 500.7 L12.24 499.81 L12.79 498.83 L13.2 497.79 L13.45 496.72 L13.53
+						 495.64 Z" class="st45"/>
+		</g>
+		<g id="shape261-400" v:mID="261" v:groupContext="shape" transform="translate(109.959,-101.136)">
+			<title>Robot_Far_Front_Hub</title>
+			<path d="M6.77 499.46 L6.72 498.93 L6.6 498.42 L6.4 497.95 L6.12 497.52 L5.77 497.15 L5.37 496.85 L4.92 496.62 L4.43
+						 496.47 L3.91 496.4 L3.38 496.42 L2.85 496.52 L2.34 496.7 L1.85 496.96 L1.39 497.29 L0.99 497.69 L0.65 498.13
+						 L0.37 498.62 L0.17 499.14 L0.04 499.68 L0 500.22 L0.04 500.75 L0.17 501.26 L0.37 501.73 L0.65 502.16 L0.99
+						 502.53 L1.39 502.83 L1.85 503.06 L2.34 503.21 L2.85 503.28 L3.38 503.26 L3.91 503.16 L4.43 502.98 L4.92
+						 502.72 L5.37 502.39 L5.77 501.99 L6.12 501.54 L6.4 501.05 L6.6 500.53 L6.72 500 L6.77 499.46 Z"
+					class="st46"/>
+		</g>
+		<g id="shape262-402" v:mID="262" v:groupContext="shape" transform="translate(112.324,-103.445)">
+			<title>Robot_Far_Front_AxleBolt</title>
+			<ellipse cx="1.08" cy="502.2" rx="1.08" ry="1.08" class="st47"/>
+		</g>
+		<g id="shape263-404" v:mID="263" v:groupContext="shape" transform="translate(108.637,-101.207)">
+			<title>Robot_FarCarrier_Front_Left</title>
+			<path d="M1.48 503.28 L0 502.03 L0 486.96 L1.48 488.22 L1.48 503.28 Z" class="st48"/>
+		</g>
+		<g id="shape264-406" v:mID="264" v:groupContext="shape" transform="translate(110.114,-101.207)">
+			<title>Robot_FarCarrier_Front_Near</title>
+			<path d="M0 503.28 L8.8 502.29 L8.8 487.23 L0 488.22 L0 503.28 Z" class="st49"/>
+		</g>
+		<g id="shape265-408" v:mID="265" v:groupContext="shape" transform="translate(108.637,-116.271)">
+			<title>Robot_FarCarrier_Front_Top</title>
+			<path d="M1.48 503.28 L10.27 502.29 L8.8 501.04 L0 502.03 L1.48 503.28 Z" class="st50"/>
+		</g>
+		<g id="shape266-410" v:mID="266" v:groupContext="shape" transform="translate(51.6207,-90.0463)">
+			<title>Robot_Chassis_Left</title>
+			<path d="M17.24 503.28 L0 488.64 L0 473.24 L17.24 487.87 L17.24 503.28 Z" class="st51"/>
+		</g>
+		<g id="shape267-412" v:mID="267" v:groupContext="shape" transform="translate(68.8585,-90.0463)">
+			<title>Robot_Chassis_Near</title>
+			<path d="M0 503.28 L71.04 495.29 L71.04 479.88 L0 487.87 L0 503.28 Z" class="st52"/>
+		</g>
+		<g id="shape268-414" v:mID="268" v:groupContext="shape" transform="translate(51.6207,-105.453)">
+			<title>Robot_Chassis_Top</title>
+			<path d="M17.24 503.28 L88.28 495.29 L71.04 480.65 L0 488.64 L17.24 503.28 Z" class="st53"/>
+		</g>
+		<g id="shape269-416" v:mID="269" v:groupContext="shape" transform="translate(72.6102,-79.752)">
+			<title>Robot_NearCarrier_Rear_Left</title>
+			<path d="M1.48 503.28 L0 502.03 L0 486.96 L1.48 488.22 L1.48 503.28 Z" class="st54"/>
+		</g>
+		<g id="shape270-418" v:mID="270" v:groupContext="shape" transform="translate(74.0877,-79.752)">
+			<title>Robot_NearCarrier_Rear_Near</title>
+			<path d="M0 503.28 L8.8 502.29 L8.8 487.23 L0 488.22 L0 503.28 Z" class="st55"/>
+		</g>
+		<g id="shape271-420" v:mID="271" v:groupContext="shape" transform="translate(72.6102,-94.8167)">
+			<title>Robot_NearCarrier_Rear_Top</title>
+			<path d="M1.48 503.28 L10.27 502.29 L8.8 501.04 L0 502.03 L1.48 503.28 Z" class="st56"/>
+		</g>
+		<g id="shape272-422" v:mID="272" v:groupContext="shape" transform="translate(76.577,-79.7253)">
+			<title>Robot_Axle_Rear</title>
+			<path d="M-0 499.26 L4.74 503.28" class="st57"/>
+		</g>
+		<g id="shape273-425" v:mID="273" v:groupContext="shape" transform="translate(69.2745,-70.6062)">
+			<title>Robot_Near_Rear_Tread</title>
+			<path d="M0 492.56 L0.11 491.12 L0.44 489.7 L0.98 488.33 L1.71 487.03 L2.63 485.84 L3.7 484.8 L4.89 483.92 L6.19 483.23
+						 L7.56 482.74 L8.96 482.47 L10.37 482.43 L11.73 482.61 L13.03 483.01 L14.23 483.61 L15.3 484.42 L18.38 487.03
+						 L19.3 488.01 L20.03 489.14 L20.57 490.4 L20.9 491.75 L21.01 493.15 L20.9 494.58 L20.57 496.01 L20.03 497.38
+						 L19.3 498.68 L18.38 499.86 L17.31 500.91 L16.11 501.79 L14.81 502.48 L13.45 502.96 L12.04 503.23 L10.64
+						 503.28 L9.27 503.1 L7.97 502.7 L6.77 502.09 L5.7 501.29 L2.63 498.68 L1.71 497.7 L0.98 496.56 L0.44 495.31
+						 L0.11 493.96 L0 492.56 Z" class="st43"/>
+		</g>
+		<g id="shape274-427" v:mID="274" v:groupContext="shape" transform="translate(72.3527,-70.6062)">
+			<title>Robot_Near_Rear_Sidewall</title>
+			<path d="M17.93 493.15 L17.82 491.75 L17.49 490.4 L16.95 489.14 L16.22 488.01 L15.3 487.03 L14.23 486.23 L13.03 485.62
+						 L11.73 485.22 L10.37 485.04 L8.96 485.09 L7.56 485.36 L6.19 485.84 L4.89 486.53 L3.7 487.41 L2.63 488.46
+						 L1.71 489.64 L0.98 490.94 L0.44 492.32 L0.11 493.74 L0 495.17 L0.11 496.58 L0.44 497.92 L0.98 499.18 L1.71
+						 500.31 L2.63 501.29 L3.7 502.09 L4.89 502.7 L6.19 503.1 L7.56 503.28 L8.96 503.23 L10.37 502.96 L11.73 502.48
+						 L13.03 501.79 L14.23 500.91 L15.3 499.86 L16.22 498.68 L16.95 497.38 L17.49 496.01 L17.82 494.58 L17.93
+						 493.15 Z" class="st44"/>
+		</g>
+		<g id="shape275-429" v:mID="275" v:groupContext="shape" transform="translate(74.6132,-72.7907)">
+			<title>Robot_Near_Rear_SidewallRing</title>
+			<path d="M13.53 495.64 L13.45 494.57 L13.2 493.56 L12.79 492.61 L12.24 491.76 L11.55 491.02 L10.74 490.41 L9.84 489.95
+						 L8.86 489.65 L7.82 489.52 L6.77 489.55 L5.71 489.75 L4.68 490.12 L3.69 490.64 L2.79 491.31 L1.98 492.09
+						 L1.29 492.99 L0.74 493.97 L0.33 495.01 L0.08 496.08 L0 497.16 L0.08 498.22 L0.33 499.24 L0.74 500.18 L1.29
+						 501.04 L1.98 501.78 L2.79 502.38 L3.69 502.84 L4.68 503.15 L5.71 503.28 L6.77 503.25 L7.82 503.04 L8.86
+						 502.67 L9.84 502.15 L10.74 501.49 L11.55 500.7 L12.24 499.81 L12.79 498.83 L13.2 497.79 L13.45 496.72 L13.53
+						 495.64 Z" class="st45"/>
+		</g>
+		<g id="shape276-431" v:mID="276" v:groupContext="shape" transform="translate(77.9961,-76.2319)">
+			<title>Robot_Near_Rear_Hub</title>
+			<path d="M6.77 499.46 L6.72 498.93 L6.6 498.42 L6.4 497.95 L6.12 497.52 L5.77 497.15 L5.37 496.85 L4.92 496.62 L4.43
+						 496.47 L3.91 496.4 L3.38 496.42 L2.85 496.52 L2.34 496.7 L1.85 496.96 L1.39 497.29 L0.99 497.69 L0.65 498.13
+						 L0.37 498.62 L0.17 499.14 L0.04 499.68 L0 500.22 L0.04 500.75 L0.17 501.26 L0.37 501.73 L0.65 502.16 L0.99
+						 502.53 L1.39 502.83 L1.85 503.06 L2.34 503.21 L2.85 503.28 L3.38 503.26 L3.91 503.16 L4.43 502.98 L4.92
+						 502.72 L5.37 502.39 L5.77 501.99 L6.12 501.54 L6.4 501.05 L6.6 500.53 L6.72 500 L6.77 499.46 Z"
+					class="st46"/>
+		</g>
+		<g id="shape277-433" v:mID="277" v:groupContext="shape" transform="translate(80.3605,-78.5408)">
+			<title>Robot_Near_Rear_AxleBolt</title>
+			<ellipse cx="1.08" cy="502.2" rx="1.08" ry="1.08" class="st47"/>
+		</g>
+		<g id="shape278-435" v:mID="278" v:groupContext="shape" transform="translate(126.736,-85.8397)">
+			<title>Robot_NearCarrier_Front_Left</title>
+			<path d="M1.48 503.28 L0 502.03 L0 486.96 L1.48 488.22 L1.48 503.28 Z" class="st54"/>
+		</g>
+		<g id="shape279-437" v:mID="279" v:groupContext="shape" transform="translate(128.214,-85.8397)">
+			<title>Robot_NearCarrier_Front_Near</title>
+			<path d="M0 503.28 L8.8 502.29 L8.8 487.23 L0 488.22 L0 503.28 Z" class="st55"/>
+		</g>
+		<g id="shape280-439" v:mID="280" v:groupContext="shape" transform="translate(126.736,-100.904)">
+			<title>Robot_NearCarrier_Front_Top</title>
+			<path d="M1.48 503.28 L10.27 502.29 L8.8 501.04 L0 502.03 L1.48 503.28 Z" class="st56"/>
+		</g>
+		<g id="shape281-441" v:mID="281" v:groupContext="shape" transform="translate(130.703,-85.8131)">
+			<title>Robot_Axle_Front</title>
+			<path d="M0 499.26 L4.74 503.28" class="st57"/>
+		</g>
+		<g id="shape282-444" v:mID="282" v:groupContext="shape" transform="translate(123.401,-76.694)">
+			<title>Robot_Near_Front_Tread</title>
+			<path d="M0 492.56 L0.11 491.12 L0.44 489.7 L0.98 488.33 L1.71 487.03 L2.63 485.84 L3.7 484.8 L4.89 483.92 L6.19 483.23
+						 L7.56 482.74 L8.96 482.47 L10.37 482.43 L11.73 482.61 L13.03 483.01 L14.23 483.61 L15.3 484.42 L18.38 487.03
+						 L19.3 488.01 L20.03 489.14 L20.57 490.4 L20.9 491.75 L21.01 493.15 L20.9 494.58 L20.57 496.01 L20.03 497.38
+						 L19.3 498.68 L18.38 499.86 L17.31 500.91 L16.11 501.79 L14.81 502.48 L13.45 502.96 L12.04 503.23 L10.64
+						 503.28 L9.27 503.1 L7.97 502.7 L6.77 502.09 L5.7 501.29 L2.63 498.68 L1.71 497.7 L0.98 496.56 L0.44 495.31
+						 L0.11 493.96 L0 492.56 Z" class="st43"/>
+		</g>
+		<g id="shape283-446" v:mID="283" v:groupContext="shape" transform="translate(126.479,-76.694)">
+			<title>Robot_Near_Front_Sidewall</title>
+			<path d="M17.93 493.15 L17.82 491.75 L17.49 490.4 L16.95 489.14 L16.22 488.01 L15.3 487.03 L14.23 486.23 L13.03 485.62
+						 L11.73 485.22 L10.37 485.04 L8.96 485.09 L7.56 485.36 L6.19 485.84 L4.89 486.53 L3.7 487.41 L2.63 488.46
+						 L1.71 489.64 L0.98 490.94 L0.44 492.32 L0.11 493.74 L0 495.17 L0.11 496.58 L0.44 497.92 L0.98 499.18 L1.71
+						 500.31 L2.63 501.29 L3.7 502.09 L4.89 502.7 L6.19 503.1 L7.56 503.28 L8.96 503.23 L10.37 502.96 L11.73 502.48
+						 L13.03 501.79 L14.23 500.91 L15.3 499.86 L16.22 498.68 L16.95 497.38 L17.49 496.01 L17.82 494.58 L17.93
+						 493.15 Z" class="st44"/>
+		</g>
+		<g id="shape284-448" v:mID="284" v:groupContext="shape" transform="translate(128.739,-78.8785)">
+			<title>Robot_Near_Front_SidewallRing</title>
+			<path d="M13.53 495.64 L13.45 494.57 L13.2 493.56 L12.79 492.61 L12.24 491.76 L11.55 491.02 L10.74 490.41 L9.84 489.95
+						 L8.86 489.65 L7.82 489.52 L6.77 489.55 L5.71 489.75 L4.68 490.12 L3.69 490.64 L2.79 491.31 L1.98 492.09
+						 L1.29 492.99 L0.74 493.97 L0.33 495.01 L0.08 496.08 L0 497.16 L0.08 498.22 L0.33 499.24 L0.74 500.18 L1.29
+						 501.04 L1.98 501.78 L2.79 502.38 L3.69 502.84 L4.68 503.15 L5.71 503.28 L6.77 503.25 L7.82 503.04 L8.86
+						 502.67 L9.84 502.15 L10.74 501.49 L11.55 500.7 L12.24 499.81 L12.79 498.83 L13.2 497.79 L13.45 496.72 L13.53
+						 495.64 Z" class="st45"/>
+		</g>
+		<g id="shape285-450" v:mID="285" v:groupContext="shape" transform="translate(132.122,-82.3196)">
+			<title>Robot_Near_Front_Hub</title>
+			<path d="M6.77 499.46 L6.72 498.93 L6.6 498.42 L6.4 497.95 L6.12 497.52 L5.77 497.15 L5.37 496.85 L4.92 496.62 L4.43
+						 496.47 L3.91 496.4 L3.38 496.42 L2.85 496.52 L2.34 496.7 L1.85 496.96 L1.39 497.29 L0.99 497.69 L0.65 498.13
+						 L0.37 498.62 L0.17 499.14 L0.04 499.68 L0 500.22 L0.04 500.75 L0.17 501.26 L0.37 501.73 L0.65 502.16 L0.99
+						 502.53 L1.39 502.83 L1.85 503.06 L2.34 503.21 L2.85 503.28 L3.38 503.26 L3.91 503.16 L4.43 502.98 L4.92
+						 502.72 L5.37 502.39 L5.77 501.99 L6.12 501.54 L6.4 501.05 L6.6 500.53 L6.72 500 L6.77 499.46 Z"
+					class="st46"/>
+		</g>
+		<g id="shape286-452" v:mID="286" v:groupContext="shape" transform="translate(134.487,-84.6285)">
+			<title>Robot_Near_Front_AxleBolt</title>
+			<ellipse cx="1.08" cy="502.2" rx="1.08" ry="1.08" class="st47"/>
+		</g>
+		<g id="shape287-454" v:mID="287" v:groupContext="shape" transform="translate(84.247,-113.208)">
+			<title>Robot_Pedestal_Body</title>
+			<path d="M0 482.73 L0.08 482.17 L0.44 481.62 L1.07 481.1 L1.96 480.61 L3.09 480.18 L4.42 479.8 L5.93 479.49 L7.57 479.26
+						 L9.31 479.11 L11.11 479.05 L12.92 479.07 L14.69 479.18 L16.38 479.38 L17.95 479.65 L19.37 480 L20.59 480.41
+						 L21.59 480.88 L22.34 481.39 L22.82 481.92 L23.03 482.48 L23.03 499.6 L22.95 500.16 L22.59 500.7 L21.95 501.23
+						 L21.06 501.71 L19.94 502.15 L18.61 502.53 L17.1 502.84 L15.45 503.07 L13.71 503.22 L11.92 503.28 L10.11
+						 503.26 L8.34 503.14 L6.64 502.95 L5.07 502.67 L3.66 502.33 L2.44 501.91 L1.44 501.45 L0.69 500.94 L0.2 500.4
+						 L0 499.85 L0 482.73 Z" class="st58"/>
+		</g>
+		<g id="shape288-456" v:mID="288" v:groupContext="shape" transform="translate(84.247,-130.327)">
+			<title>Robot_Pedestal_Top</title>
+			<path d="M22.34 498.5 L21.59 498 L20.59 497.53 L19.37 497.12 L17.95 496.77 L16.38 496.5 L14.69 496.3 L12.92 496.19 L11.11
+						 496.16 L9.31 496.23 L7.57 496.38 L5.93 496.61 L4.42 496.92 L3.09 497.29 L1.96 497.73 L1.07 498.22 L0.44
+						 498.74 L0.08 499.29 L0 499.85 L0.2 500.4 L0.69 500.94 L1.44 501.45 L2.44 501.91 L3.66 502.33 L5.07 502.67
+						 L6.64 502.95 L8.34 503.14 L10.11 503.26 L11.92 503.28 L13.71 503.22 L15.45 503.07 L17.1 502.84 L18.61 502.53
+						 L19.94 502.15 L21.06 501.71 L21.95 501.23 L22.59 500.7 L22.95 500.16 L23.03 499.6 L22.82 499.04 L22.34 498.5
+						 Z" class="st59"/>
+		</g>
+		<g id="shape289-458" v:mID="289" v:groupContext="shape" transform="translate(85.5063,-124.554)">
+			<title>Robot_Turret_Body</title>
+			<path d="M0 485.84 L0.07 485.35 L0.39 484.86 L0.96 484.39 L1.75 483.96 L2.75 483.57 L3.94 483.23 L5.28 482.96 L6.74 482.75
+						 L8.3 482.62 L9.9 482.56 L11.5 482.58 L13.08 482.68 L14.59 482.86 L15.99 483.1 L17.25 483.41 L18.34 483.78
+						 L19.23 484.19 L19.89 484.65 L20.33 485.13 L20.51 485.62 L20.51 500 L20.44 500.5 L20.12 500.99 L19.55 501.45
+						 L18.76 501.88 L17.76 502.27 L16.57 502.61 L15.23 502.88 L13.76 503.09 L12.21 503.22 L10.61 503.28 L9 503.26
+						 L7.43 503.16 L5.92 502.98 L4.52 502.74 L3.26 502.43 L2.17 502.06 L1.28 501.65 L0.61 501.2 L0.18 500.72 L0
+						 500.22 L0 485.84 Z" class="st60"/>
+		</g>
+		<g id="shape290-460" v:mID="290" v:groupContext="shape" transform="translate(85.5063,-138.934)">
+			<title>Robot_Turret_Top</title>
+			<path d="M19.89 499.03 L19.23 498.57 L18.34 498.16 L17.25 497.79 L15.99 497.48 L14.59 497.24 L13.08 497.06 L11.5 496.96
+						 L9.9 496.94 L8.3 497 L6.74 497.13 L5.28 497.34 L3.94 497.61 L2.75 497.95 L1.75 498.34 L0.96 498.77 L0.39
+						 499.24 L0.07 499.73 L0 500.22 L0.18 500.72 L0.61 501.2 L1.28 501.65 L2.17 502.06 L3.26 502.43 L4.52 502.74
+						 L5.92 502.98 L7.43 503.16 L9 503.26 L10.61 503.28 L12.21 503.22 L13.76 503.09 L15.23 502.88 L16.57 502.61
+						 L17.76 502.27 L18.76 501.88 L19.55 501.45 L20.12 500.99 L20.44 500.5 L20.51 500 L20.33 499.51 L19.89 499.03
+						 Z" class="st61"/>
+		</g>
+		<g id="shape291-462" v:mID="291" v:groupContext="shape" transform="translate(95.76,-133.885)">
+			<title>Robot_UpperArm_Outline</title>
+			<path d="M-0 503.28 L14.63 456.05" class="st62"/>
+		</g>
+		<g id="shape292-465" v:mID="292" v:groupContext="shape" transform="translate(95.76,-133.885)">
+			<title>Robot_UpperArm_Body</title>
+			<path d="M-0 503.28 L14.63 456.05" class="st63"/>
+		</g>
+		<g id="shape293-468" v:mID="293" v:groupContext="shape" transform="translate(110.394,-154.736)">
+			<title>Robot_Forearm_Outline</title>
+			<path d="M0 476.9 L28.2 503.28" class="st64"/>
+		</g>
+		<g id="shape294-471" v:mID="294" v:groupContext="shape" transform="translate(110.394,-154.736)">
+			<title>Robot_Forearm_Body</title>
+			<path d="M0 476.9 L28.2 503.28" class="st65"/>
+		</g>
+		<g id="shape295-474" v:mID="295" v:groupContext="shape" transform="translate(87.66,-125.785)">
+			<title>Robot_Shoulder_Housing</title>
+			<ellipse cx="8.1" cy="495.18" rx="8.1" ry="8.1" class="st66"/>
+		</g>
+		<g id="shape296-476" v:mID="296" v:groupContext="shape" transform="translate(91.224,-129.349)">
+			<title>Robot_Shoulder_Cap</title>
+			<ellipse cx="4.536" cy="498.744" rx="4.536" ry="4.536" class="st67"/>
+		</g>
+		<g id="shape297-478" v:mID="297" v:groupContext="shape" transform="translate(103.554,-174.279)">
+			<title>Robot_Elbow_Housing</title>
+			<ellipse cx="6.84" cy="496.44" rx="6.84" ry="6.84" class="st66"/>
+		</g>
+		<g id="shape298-480" v:mID="298" v:groupContext="shape" transform="translate(106.564,-177.289)">
+			<title>Robot_Elbow_Cap</title>
+			<ellipse cx="3.8304" cy="499.45" rx="3.8304" ry="3.8304" class="st67"/>
+		</g>
+		<g id="shape299-482" v:mID="299" v:groupContext="shape" transform="translate(133.013,-149.156)">
+			<title>Robot_WristBearing_Housing</title>
+			<ellipse cx="5.58" cy="497.7" rx="5.58" ry="5.58" class="st66"/>
+		</g>
+		<g id="shape300-484" v:mID="300" v:groupContext="shape" transform="translate(135.468,-151.612)">
+			<title>Robot_WristBearing_Cap</title>
+			<ellipse cx="3.1248" cy="500.155" rx="3.1248" ry="3.1248" class="st67"/>
+		</g>
+		<g id="shape301-486" v:mID="301" v:groupContext="shape" transform="translate(129.702,-148.841)">
+			<title>Robot_WristHousing_Left</title>
+			<path d="M4.93 503.28 L0 499.1 L0 492.94 L4.93 497.12 L4.93 503.28 Z" class="st68"/>
+		</g>
+		<g id="shape302-488" v:mID="302" v:groupContext="shape" transform="translate(134.628,-148.841)">
+			<title>Robot_WristHousing_Near</title>
+			<path d="M0 503.28 L12.85 501.83 L12.85 495.67 L0 497.12 L0 503.28 Z" class="st69"/>
+		</g>
+		<g id="shape303-490" v:mID="303" v:groupContext="shape" transform="translate(129.702,-155.004)">
+			<title>Robot_WristHousing_Top</title>
+			<path d="M4.93 503.28 L17.78 501.83 L12.85 497.65 L0 499.1 L4.93 503.28 Z" class="st70"/>
+		</g>
+		<g id="shape304-492" v:mID="304" v:groupContext="shape" transform="translate(126.135,-146.592)">
+			<title>Robot_Palm_Left</title>
+			<path d="M5.29 503.28 L0 498.78 L0 495.36 L5.29 499.86 L5.29 503.28 Z" class="st71"/>
+		</g>
+		<g id="shape305-494" v:mID="305" v:groupContext="shape" transform="translate(131.429,-146.592)">
+			<title>Robot_Palm_Near</title>
+			<path d="M0 503.28 L19.62 501.07 L19.62 497.65 L0 499.86 L0 503.28 Z" class="st72"/>
+		</g>
+		<g id="shape306-496" v:mID="306" v:groupContext="shape" transform="translate(126.135,-150.016)">
+			<title>Robot_Palm_Top</title>
+			<path d="M5.29 503.28 L24.92 501.07 L19.62 496.58 L0 498.78 L5.29 503.28 Z" class="st73"/>
+		</g>
+		<g id="shape307-498" v:mID="307" v:groupContext="shape" transform="translate(142.112,-138.113)">
+			<title>Robot_FarFinger_Left</title>
+			<path d="M3.45 503.28 L0 500.35 L0 487.34 L3.45 490.27 L3.45 503.28 Z" class="st74"/>
+		</g>
+		<g id="shape308-500" v:mID="308" v:groupContext="shape" transform="translate(145.56,-138.113)">
+			<title>Robot_FarFinger_Near</title>
+			<path d="M0 503.28 L3.72 502.86 L3.72 489.85 L0 490.27 L0 503.28 Z" class="st75"/>
+		</g>
+		<g id="shape309-502" v:mID="309" v:groupContext="shape" transform="translate(142.112,-151.124)">
+			<title>Robot_FarFinger_Top</title>
+			<path d="M3.45 503.28 L7.17 502.86 L3.72 499.93 L0 500.35 L3.45 503.28 Z" class="st76"/>
+		</g>
+		<g id="shape310-504" v:mID="310" v:groupContext="shape" transform="translate(142.189,-138.303)">
+			<title>Robot_FarPad_Left</title>
+			<path d="M2.96 503.28 L0 500.77 L0 490.5 L2.96 493.01 L2.96 503.28 Z" class="st77"/>
+		</g>
+		<g id="shape311-506" v:mID="311" v:groupContext="shape" transform="translate(145.144,-138.303)">
+			<title>Robot_FarPad_Near</title>
+			<path d="M0 503.28 L2.71 502.98 L2.71 492.7 L0 493.01 L0 503.28 Z" class="st78"/>
+		</g>
+		<g id="shape312-508" v:mID="312" v:groupContext="shape" transform="translate(142.189,-148.575)">
+			<title>Robot_FarPad_Top</title>
+			<path d="M2.96 503.28 L5.66 502.98 L2.71 500.47 L0 500.77 L2.96 503.28 Z" class="st79"/>
+		</g>
+		<g id="shape313-510" v:mID="313" v:groupContext="shape" transform="translate(131.671,-136.848)">
+			<title>Robot_Payload_Left</title>
+			<path d="M3.69 503.28 L0 500.14 L0 489.87 L3.69 493.01 L3.69 503.28 Z" class="st80"/>
+		</g>
+		<g id="shape314-512" v:mID="314" v:groupContext="shape" transform="translate(135.365,-136.848)">
+			<title>Robot_Payload_Near</title>
+			<path d="M0 503.28 L10.15 502.14 L10.15 491.87 L0 493.01 L0 503.28 Z" class="st81"/>
+		</g>
+		<g id="shape315-514" v:mID="315" v:groupContext="shape" transform="translate(131.671,-147.119)">
+			<title>Robot_Payload_Top</title>
+			<path d="M3.69 503.28 L13.84 502.14 L10.15 499 L0 500.14 L3.69 503.28 Z" class="st82"/>
+		</g>
+		<g id="shape316-516" v:mID="316" v:groupContext="shape" transform="translate(129.334,-136.857)">
+			<title>Robot_NearPad_Left</title>
+			<path d="M2.96 503.28 L0 500.77 L0 490.5 L2.96 493.01 L2.96 503.28 Z" class="st77"/>
+		</g>
+		<g id="shape317-518" v:mID="317" v:groupContext="shape" transform="translate(132.289,-136.857)">
+			<title>Robot_NearPad_Near</title>
+			<path d="M0 503.28 L2.71 502.98 L2.71 492.7 L0 493.01 L0 503.28 Z" class="st78"/>
+		</g>
+		<g id="shape318-520" v:mID="318" v:groupContext="shape" transform="translate(129.334,-147.129)">
+			<title>Robot_NearPad_Top</title>
+			<path d="M2.96 503.28 L5.66 502.98 L2.71 500.47 L0 500.77 L2.96 503.28 Z" class="st79"/>
+		</g>
+		<g id="shape319-522" v:mID="319" v:groupContext="shape" transform="translate(127.904,-136.515)">
+			<title>Robot_NearFinger_Left</title>
+			<path d="M3.45 503.28 L0 500.35 L0 487.34 L3.45 490.27 L3.45 503.28 Z" class="st74"/>
+		</g>
+		<g id="shape320-524" v:mID="320" v:groupContext="shape" transform="translate(131.352,-136.515)">
+			<title>Robot_NearFinger_Near</title>
+			<path d="M0 503.28 L3.72 502.86 L3.72 489.85 L0 490.27 L0 503.28 Z" class="st75"/>
+		</g>
+		<g id="shape321-526" v:mID="321" v:groupContext="shape" transform="translate(127.904,-149.525)">
+			<title>Robot_NearFinger_Top</title>
+			<path d="M3.45 503.28 L7.17 502.86 L3.72 499.93 L0 500.35 L3.45 503.28 Z" class="st76"/>
+		</g>
+		<g id="shape322-528" v:mID="322" v:groupContext="shape" transform="translate(160.017,-86.1545)">
+			<title>Destination_Zone</title>
+			<path d="M55.84 491.34 L54.32 490.28 L52.36 489.28 L50.01 488.38 L47.28 487.57 L44.25 486.88 L40.94 486.32 L37.43 485.9
+						 L33.77 485.62 L30.03 485.5 L26.26 485.52 L22.54 485.7 L18.92 486.03 L15.47 486.49 L12.25 487.1 L9.32 487.83
+						 L6.71 488.67 L4.48 489.61 L2.67 490.63 L1.31 491.71 L0.41 492.84 L0 494 L0.08 495.16 L0.66 496.32 L1.71
+						 497.43 L3.23 498.5 L5.18 499.49 L7.54 500.4 L10.26 501.21 L13.3 501.89 L16.6 502.45 L20.11 502.88 L23.77
+						 503.15 L27.52 503.28 L31.28 503.25 L35.01 503.08 L38.62 502.75 L42.07 502.28 L45.29 501.68 L48.23 500.95
+						 L50.83 500.11 L53.06 499.17 L54.87 498.15 L56.24 497.06 L57.14 495.93 L57.55 494.78 L57.46 493.61 L56.89
+						 492.46 L55.84 491.34 L55.84 491.34 Z" class="st83"/>
+		</g>
+		<g id="shape323-530" v:mID="323" v:groupContext="shape" transform="translate(181.868,-92.9069)">
+			<title>Destination_Block_Left</title>
+			<path d="M3.69 503.28 L0 500.14 L0 489.87 L3.69 493.01 L3.69 503.28 Z" class="st84"/>
+		</g>
+		<g id="shape324-532" v:mID="324" v:groupContext="shape" transform="translate(185.562,-92.9069)">
+			<title>Destination_Block_Near</title>
+			<path d="M0 503.28 L10.15 502.14 L10.15 491.87 L0 493.01 L0 503.28 Z" class="st85"/>
+		</g>
+		<g id="shape325-534" v:mID="325" v:groupContext="shape" transform="translate(181.868,-103.178)">
+			<title>Destination_Block_Top</title>
+			<path d="M3.69 503.28 L13.84 502.14 L10.15 499 L0 500.14 L3.69 503.28 Z" class="st86"/>
+		</g>
+		<g id="shape326-536" v:mID="326" v:groupContext="shape" transform="translate(365.4,-352.8)">
+			<title>ClosedLoop_CheckReject_5.075</title>
+			<path d="M0 503.28 L0 485.28" class="st17"/>
+		</g>
+		<g id="shape327-539" v:mID="327" v:groupContext="shape" transform="translate(364.248,-369.648)">
+			<title>ClosedLoop_CheckRejectJoin_5.075</title>
+			<ellipse cx="1.152" cy="502.128" rx="1.152" ry="1.152" class="st37"/>
+		</g>
+		<g id="shape328-541" v:mID="328" v:groupContext="shape" transform="translate(483.12,-352.8)">
+			<title>ClosedLoop_CheckReject_6.71</title>
+			<path d="M0 503.28 L0 485.28" class="st17"/>
+		</g>
+		<g id="shape329-544" v:mID="329" v:groupContext="shape" transform="translate(481.968,-369.648)">
+			<title>ClosedLoop_CheckRejectJoin_6.71</title>
+			<ellipse cx="1.152" cy="502.128" rx="1.152" ry="1.152" class="st37"/>
+		</g>
+		<g id="shape330-546" v:mID="330" v:groupContext="shape" transform="translate(651.6,-352.8)">
+			<title>ClosedLoop_CheckReject_9.05</title>
+			<path d="M0 503.28 L0 485.28" class="st17"/>
+		</g>
+		<g id="shape331-549" v:mID="331" v:groupContext="shape" transform="translate(650.448,-369.648)">
+			<title>ClosedLoop_CheckRejectJoin_9.05</title>
+			<ellipse cx="1.152" cy="502.128" rx="1.152" ry="1.152" class="st37"/>
+		</g>
+		<g id="shape332-551" v:mID="332" v:groupContext="shape" transform="translate(514.8,-223.92)">
+			<title>ClosedLoop_Prediction_Upper</title>
+			<path d="M37.44 453.6 L0 453.6 L0 503.28" class="st87"/>
+		</g>
+		<g id="shape333-554" v:mID="333" v:groupContext="shape" transform="translate(16.56,289.44) rotate(-90)">
+			<title>ClosedLoop_Prediction_ActionBridge</title>
+			<path d="M0 498.24 A5.04 5.04 -180 1 0 10.08 498.24" class="st87"/>
+		</g>
+		<g id="shape334-557" v:mID="334" v:groupContext="shape" transform="translate(514.8,-197.28)">
+			<title>ClosedLoop_Prediction_To_Monitor_Route</title>
+			<path d="M0 486.72 L0 503.28" class="st87"/>
+		</g>
+		<g id="shape335-560" v:mID="335" v:groupContext="shape" transform="translate(514.8,809.28) rotate(180)">
+			<title>ClosedLoop_Prediction_To_Monitor</title>
+			<path d="M0 503.28 L11.98 503.28" class="st88"/>
+		</g>
+		<g id="shape336-566" v:mID="336" v:groupContext="shape" transform="translate(538.56,-224.64)">
+			<title>ClosedLoop_Prediction_Label</title>
+			<desc>预测边界</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="40.32" cy="497.16" width="80.65" height="12.24"/>
+			<rect x="0" y="491.04" width="80.64" height="12.24" class="st5"/>
+			<text x="22.32" y="499.86" class="st90" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>预测边界</text>		</g>
+		<g id="shape337-569" v:mID="337" v:groupContext="shape" transform="translate(257.76,-218.88)">
+			<title>Verified_Action_To_Execution_Route</title>
+			<path d="M374.04 465.12 L374.04 503.28 L0 503.28" class="st17"/>
+		</g>
+		<g id="shape338-572" v:mID="338" v:groupContext="shape" transform="translate(761.04,284.4) rotate(90)">
+			<title>Verified_Action_To_Execution</title>
+			<path d="M0 503.28 L13.42 503.28" class="st35"/>
+		</g>
+		<g id="shape339-577" v:mID="339" v:groupContext="shape" transform="translate(309.6,-174.96)">
+			<title>ClosedLoop_Stage_Result_To_Monitor</title>
+			<path d="M0 503.28 L43.66 503.28" class="st35"/>
+		</g>
+		<g id="shape340-582" v:mID="340" v:groupContext="shape" transform="translate(499.68,-172.8)">
+			<title>ClosedLoop_Verification_Timing</title>
+			<desc>结束时</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="13.68" cy="497.16" width="27.36" height="12.24"/>
+			<rect x="0" y="491.04" width="27.36" height="12.24" class="st5"/>
+			<text x="1.68" y="499.56" class="st91" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>结束时</text>		</g>
+		<g id="shape341-585" v:mID="341" v:groupContext="shape" transform="translate(176.4,-115.92)">
+			<title>Execution_To_Plant_Route</title>
+			<path d="M21.6 444.24 L0 444.24 L0 503.28" class="st17"/>
+		</g>
+		<g id="shape342-588" v:mID="342" v:groupContext="shape" transform="translate(176.4,890.64) rotate(180)">
+			<title>Execution_To_Plant</title>
+			<path d="M0 503.28 L25.66 503.28" class="st35"/>
+		</g>
+		<g id="shape343-593" v:mID="343" v:groupContext="shape" transform="translate(139.68,-65.52)">
+			<title>ClosedLoop_Plant_Measurement_Route</title>
+			<path d="M0 457.2 L7.92 457.2 L7.92 503.28 L202.32 503.28 L202.32 424.08" class="st87"/>
+		</g>
+		<g id="shape344-596" v:mID="344" v:groupContext="shape" transform="translate(342,-144.72)">
+			<title>ClosedLoop_Plant_To_Monitor</title>
+			<path d="M0 503.28 L11.26 503.28" class="st88"/>
+		</g>
+		<g id="shape345-601" v:mID="345" v:groupContext="shape" transform="translate(201.6,-59.76)">
+			<title>ClosedLoop_Measurement_Label</title>
+			<desc>MuJoCo 实测</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="63" cy="496.8" width="126" height="12.96"/>
+			<rect x="0" y="490.32" width="126" height="12.96" class="st1"/>
+			<text x="38.25" y="499.5" class="st90" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>MuJoCo 实测</text>		</g>
+		<g id="shape346-604" v:mID="346" v:groupContext="shape" transform="translate(230.4,-96.48)">
+			<title>ClosedLoop_Speed_Adjustment</title>
+			<rect x="0" y="467.28" width="79.2" height="36" class="st92"/>
+		</g>
+		<g id="shape347-606" v:mID="347" v:groupContext="shape" transform="translate(233.28,-97.92)">
+			<title>ClosedLoop_Speed_Adjustment_Text</title>
+			<desc>调整执行速度 持续限速</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="36.72" cy="486.72" width="73.44" height="33.12"/>
+			<rect x="0" y="470.16" width="73.44" height="33.12" class="st5"/>
+			<text x="5.22" y="483.57" class="st6" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>调整执行速度<v:newlineChar/><tspan
+						x="15.72" dy="1.2em" class="st9">持续限速</tspan></text>		</g>
+		<g id="shape348-610" v:mID="348" v:groupContext="shape" transform="translate(347.04,-114.48)">
+			<title>ClosedLoop_Speed_Feedback_Right</title>
+			<path d="M41.76 484.56 L41.76 503.28 L0 503.28" class="st40"/>
+		</g>
+		<g id="shape349-613" v:mID="349" v:groupContext="shape" transform="translate(336.96,-114.48)">
+			<title>ClosedLoop_Speed_MeasurementBridge</title>
+			<path d="M0 503.28 A5.04 5.04 0 0 1 10.08 503.28" class="st40"/>
+		</g>
+		<g id="shape350-616" v:mID="350" v:groupContext="shape" transform="translate(336.96,892.08) rotate(180)">
+			<title>ClosedLoop_Monitor_To_Speed</title>
+			<path d="M0 503.28 L22.06 503.28" class="st93"/>
+		</g>
+		<g id="shape351-621" v:mID="351" v:groupContext="shape" transform="translate(-233.28,370.8) rotate(-90)">
+			<title>ClosedLoop_Speed_To_Execution</title>
+			<path d="M0 503.28 L11.98 503.28" class="st93"/>
+		</g>
+		<g id="shape352-626" v:mID="352" v:groupContext="shape" transform="translate(354.24,-107.28)">
+			<title>ClosedLoop_Speed_Label</title>
+			<desc>失配→降速</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="32.4" cy="496.08" width="64.8" height="14.4"/>
+			<rect x="0" y="488.88" width="64.8" height="14.4" class="st1"/>
+			<text x="9.9" y="498.78" class="st90" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>失配→降速</text>		</g>
+		<g id="shape353-629" v:mID="353" v:groupContext="shape" transform="translate(446.4,-110.16)">
+			<title>ClosedLoop_Runtime_Abort_Left</title>
+			<path d="M0 480.24 L0 503.28 L15.12 503.28" class="st40"/>
+		</g>
+		<g id="shape354-632" v:mID="354" v:groupContext="shape" transform="translate(461.52,-105.12)">
+			<title>ClosedLoop_Runtime_StateBridge</title>
+			<path d="M0 498.24 A5.04 5.04 -180 0 0 10.08 498.24" class="st40"/>
+		</g>
+		<g id="shape355-635" v:mID="355" v:groupContext="shape" transform="translate(471.6,-110.16)">
+			<title>ClosedLoop_Runtime_To_Recovery_Route</title>
+			<path d="M-0 503.28 L79.2 503.28" class="st40"/>
+		</g>
+		<g id="shape356-638" v:mID="356" v:groupContext="shape" transform="translate(1054.08,393.12) rotate(90)">
+			<title>ClosedLoop_Runtime_To_Recovery</title>
+			<path d="M0 503.28 L4.78 503.28" class="st93"/>
+		</g>
+		<g id="shape357-643" v:mID="357" v:groupContext="shape" transform="translate(483.84,-102.96)">
+			<title>ClosedLoop_Runtime_Abort_Label</title>
+			<desc>需停机恢复</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="28.8" cy="496.08" width="57.6" height="14.4"/>
+			<rect x="0" y="488.88" width="57.6" height="14.4" class="st1"/>
+			<text x="7.55" y="498.63" class="st94" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>需停机恢复</text>		</g>
+		<g id="shape358-646" v:mID="358" v:groupContext="shape" transform="translate(529.2,928.8) rotate(180)">
+			<title>Recovery_To_Update</title>
+			<path d="M0 503.28 L40.06 503.28" class="st35"/>
+		</g>
+		<g id="shape359-651" v:mID="359" v:groupContext="shape" transform="translate(673.2,-77.76)">
+			<title>Recovery_Exhausted_To_Stop</title>
+			<path d="M0 503.28 L44.38 503.28" class="st35"/>
+		</g>
+		<g id="shape360-656" v:mID="360" v:groupContext="shape" transform="translate(466.56,-100.08)">
+			<title>ClosedLoop_Update_Return_Lower</title>
+			<path d="M0 503.28 L0 477.36 L66.24 477.36 L66.24 439.2" class="st17"/>
+		</g>
+		<g id="shape361-659" v:mID="361" v:groupContext="shape" transform="translate(29.52,339.12) rotate(-90)">
+			<title>ClosedLoop_Update_FeedbackBridge</title>
+			<path d="M0 503.28 A5.04 5.04 0 0 1 10.08 503.28" class="st17"/>
+		</g>
+		<g id="shape362-662" v:mID="362" v:groupContext="shape" transform="translate(532.8,-174.24)">
+			<title>ClosedLoop_Update_Return_Middle</title>
+			<path d="M0 503.28 L0 463.68" class="st17"/>
+		</g>
+		<g id="shape363-665" v:mID="363" v:groupContext="shape" transform="translate(29.52,289.44) rotate(-90)">
+			<title>ClosedLoop_Update_ActionBridge</title>
+			<path d="M0 503.28 A5.04 5.04 0 1 1 10.08 503.28" class="st17"/>
+		</g>
+		<g id="shape364-668" v:mID="364" v:groupContext="shape" transform="translate(519.84,-223.92)">
+			<title>ClosedLoop_Update_Return_UpperRight</title>
+			<path d="M12.96 503.28 L12.96 480.24 L0 480.24" class="st17"/>
+		</g>
+		<g id="shape365-671" v:mID="365" v:groupContext="shape" transform="translate(509.76,-246.96)">
+			<title>ClosedLoop_Update_PredictionBridge</title>
+			<path d="M0 503.28 A5.04 5.04 0 0 1 10.08 503.28" class="st17"/>
+		</g>
+		<g id="shape366-674" v:mID="366" v:groupContext="shape" transform="translate(244.8,-246.96)">
+			<title>ClosedLoop_Update_To_Candidates_Route</title>
+			<path d="M264.96 503.28 L-0 503.28" class="st17"/>
+		</g>
+		<g id="shape367-677" v:mID="367" v:groupContext="shape" transform="translate(-258.48,256.32) rotate(-90)">
+			<title>ClosedLoop_Update_To_Candidates</title>
+			<path d="M0 503.28 L50.14 503.28" class="st35"/>
+		</g>
+		<g id="shape368-682" v:mID="368" v:groupContext="shape" transform="translate(334.8,-231.84)">
+			<title>ClosedLoop_Revalidate_Label</title>
+			<desc>保持限速重新完整复验</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="79.2" cy="496.8" width="158.4" height="12.96"/>
+			<rect x="0" y="490.32" width="158.4" height="12.96" class="st1"/>
+			<text x="29.7" y="499.5" class="st7" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>保持限速，重新完整复验</text>		</g>
+		<g id="shape369-685" v:mID="369" v:groupContext="shape" transform="translate(316.8,-254.88)">
+			<title>ClosedLoop_NoAction_Recovery</title>
+			<rect x="0" y="468.72" width="151.2" height="34.56" class="st95"/>
+		</g>
+		<g id="shape370-687" v:mID="370" v:groupContext="shape" transform="translate(319.68,-256.32)">
+			<title>ClosedLoop_NoAction_Recovery_Text</title>
+			<desc>无动作有界任务恢复 换停车位/备用落点</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="72.72" cy="487.44" width="145.44" height="31.68"/>
+			<rect x="0" y="471.6" width="145.44" height="31.68" class="st5"/>
+			<text x="20.22" y="484.29" class="st6" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>无动作：有界任务恢复<v:newlineChar/><tspan
+						x="28.1" dy="1.2em" class="st9">换停车位</tspan>/备用落点</text>		</g>
+		<g id="shape371-691" v:mID="371" v:groupContext="shape" transform="translate(273.6,-272.16)">
+			<title>ClosedLoop_NoAction_To_Recovery_Route</title>
+			<path d="M0 473.04 L0 503.28" class="st17"/>
+		</g>
+		<g id="shape372-694" v:mID="372" v:groupContext="shape" transform="translate(273.6,-272.16)">
+			<title>ClosedLoop_NoAction_To_Recovery</title>
+			<path d="M0 503.28 L37.9 503.28" class="st35"/>
+		</g>
+		<g id="shape373-699" v:mID="373" v:groupContext="shape" transform="translate(275.76,-276.48)">
+			<title>ClosedLoop_NoAction_Label</title>
+			<desc>无动作</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="19.44" cy="496.8" width="38.89" height="12.96"/>
+			<rect x="0" y="490.32" width="38.88" height="12.96" class="st5"/>
+			<text x="6.69" y="499.35" class="st13" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>无动作</text>		</g>
+		<g id="shape374-702" v:mID="374" v:groupContext="shape" transform="translate(392.4,-246.96)">
+			<title>ClosedLoop_Task_Recovery_To_Checks</title>
+			<path d="M0 495.36 L0 503.28" class="st17"/>
+		</g>
+		<g id="shape375-705" v:mID="375" v:groupContext="shape" transform="translate(391.248,-245.808)">
+			<title>ClosedLoop_Task_Recovery_Join</title>
+			<ellipse cx="1.152" cy="502.128" rx="1.152" ry="1.152" class="st37"/>
+		</g>
+		<g id="shape376-707" v:mID="376" v:groupContext="shape" transform="translate(468,-272.16)">
+			<title>ClosedLoop_Task_Exhaustion_Upper</title>
+			<path d="M0 503.28 L16.56 503.28 L16.56 479.52 L250.56 479.52 L250.56 496.8" class="st17"/>
+		</g>
+		<g id="shape377-710" v:mID="377" v:groupContext="shape" transform="translate(220.32,234.72) rotate(-90)">
+			<title>ClosedLoop_Task_BoundsBridge</title>
+			<path d="M0 498.24 A5.04 5.04 -180 1 0 10.08 498.24" class="st17"/>
+		</g>
+		<g id="shape378-713" v:mID="378" v:groupContext="shape" transform="translate(694.8,-174.24)">
+			<title>ClosedLoop_Task_Exhaustion_Middle</title>
+			<path d="M23.76 408.96 L23.76 440.64 L0 440.64 L0 503.28" class="st17"/>
+		</g>
+		<g id="shape379-716" v:mID="379" v:groupContext="shape" transform="translate(196.56,339.12) rotate(-90)">
+			<title>ClosedLoop_Task_YesBridge</title>
+			<path d="M0 498.24 A5.04 5.04 -180 0 0 10.08 498.24" class="st17"/>
+		</g>
+		<g id="shape380-719" v:mID="380" v:groupContext="shape" transform="translate(694.8,-77.76)">
+			<title>ClosedLoop_Task_Exhaustion_StopBus</title>
+			<path d="M0 416.88 L0 503.28" class="st17"/>
+		</g>
+		<g id="shape381-722" v:mID="381" v:groupContext="shape" transform="translate(536.4,-290.88)">
+			<title>ClosedLoop_Task_Exhaustion_Label</title>
+			<desc>耗尽/超时</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="55.8" cy="497.88" width="111.6" height="10.8"/>
+			<rect x="0" y="492.48" width="111.6" height="10.8" class="st1"/>
+			<text x="37.8" y="500.28" class="st91" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>耗尽/超时</text>		</g>
+		<g id="shape382-725" v:mID="382" v:groupContext="shape" transform="translate(497.52,-131.04)">
+			<title>ClosedLoop_Numerical_Upper</title>
+			<path d="M0 487.44 L17.28 487.44 L17.28 503.28" class="st17"/>
+		</g>
+		<g id="shape383-728" v:mID="383" v:groupContext="shape" transform="translate(16.56,382.32) rotate(-90)">
+			<title>ClosedLoop_Numerical_StateBridge</title>
+			<path d="M0 498.24 A5.04 5.04 -180 0 0 10.08 498.24" class="st17"/>
+		</g>
+		<g id="shape384-731" v:mID="384" v:groupContext="shape" transform="translate(514.8,-120.24)">
+			<title>ClosedLoop_Numerical_Middle</title>
+			<path d="M0 502.56 L0 503.28 L77.76 503.28" class="st17"/>
+		</g>
+		<g id="shape385-734" v:mID="385" v:groupContext="shape" transform="translate(592.56,-115.2)">
+			<title>ClosedLoop_Numerical_NoBridge</title>
+			<path d="M0 498.24 A5.04 5.04 -180 0 0 10.08 498.24" class="st17"/>
+		</g>
+		<g id="shape386-737" v:mID="386" v:groupContext="shape" transform="translate(602.64,-120.24)">
+			<title>ClosedLoop_Numerical_StopBus</title>
+			<path d="M0 503.28 L92.16 503.28" class="st17"/>
+		</g>
+		<g id="shape387-740" v:mID="387" v:groupContext="shape" transform="translate(693.648,-119.088)">
+			<title>ClosedLoop_Numerical_StopJoin</title>
+			<ellipse cx="1.152" cy="502.128" rx="1.152" ry="1.152" class="st37"/>
+		</g>
+		<g id="shape388-742" v:mID="388" v:groupContext="shape" transform="translate(693.648,-76.608)">
+			<title>ClosedLoop_Task_StopJoin</title>
+			<ellipse cx="1.152" cy="502.128" rx="1.152" ry="1.152" class="st37"/>
+		</g>
+		<g id="shape389-744" v:mID="389" v:groupContext="shape" transform="translate(699.84,-123.84)">
+			<title>ClosedLoop_Numerical_Label</title>
+			<desc>数值异常停止执行</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="52.56" cy="496.44" width="105.12" height="13.68"/>
+			<rect x="0" y="489.6" width="105.12" height="13.68" class="st5"/>
+			<text x="12.06" y="499.14" class="st7" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>数值异常：停止执行</text>		</g>
+		<g id="shape390-747" v:mID="390" v:groupContext="shape" transform="translate(656.64,-169.2)">
+			<title>Decision_Yes_To_Next</title>
+			<path d="M0 503.28 L45.1 503.28" class="st35"/>
+		</g>
+		<g id="shape391-752" v:mID="391" v:groupContext="shape" transform="translate(806.4,-169.2)">
+			<title>Next_Target_Return_Outer</title>
+			<path d="M0 503.28 L32.4 503.28 L32.4 301.68 L10.8 301.68" class="st17"/>
+		</g>
+		<g id="shape392-755" v:mID="392" v:groupContext="shape" transform="translate(712.08,-209.52)">
+			<title>ClosedLoop_Task_Complete</title>
+			<rect x="0" y="481.68" width="86.4" height="21.6" class="st96"/>
+		</g>
+		<g id="shape393-757" v:mID="393" v:groupContext="shape" transform="translate(714.96,-210.96)">
+			<title>ClosedLoop_Task_Complete_Text</title>
+			<desc>任务完成</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="40.32" cy="493.92" width="80.65" height="18.72"/>
+			<rect x="0" y="484.56" width="80.64" height="18.72" class="st5"/>
+			<text x="19.32" y="497.07" class="st6" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>任务完成</text>		</g>
+		<g id="shape394-760" v:mID="394" v:groupContext="shape" transform="translate(253.44,306) rotate(-90)">
+			<title>ClosedLoop_AllDone_To_End</title>
+			<path d="M0 503.28 L6.94 503.28" class="st35"/>
+		</g>
+		<g id="shape395-765" v:mID="395" v:groupContext="shape" transform="translate(766.8,-198)">
+			<title>ClosedLoop_AllDone_Label</title>
+			<desc>全部完成</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="23.4" cy="496.8" width="46.8" height="12.96"/>
+			<rect x="0" y="490.32" width="46.8" height="12.96" class="st5"/>
+			<text x="5.4" y="499.5" class="st7" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>全部完成</text>		</g>
+		<g id="shape396-768" v:mID="396" v:groupContext="shape" transform="translate(224.64,-481.68)">
+			<title>ClosedLoop_Legend_Line0</title>
+			<path d="M0 503.28 L25.92 503.28" class="st17"/>
+		</g>
+		<g id="shape397-771" v:mID="397" v:groupContext="shape" transform="translate(257.76,-474.48)">
+			<title>ClosedLoop_Legend_Text0</title>
+			<desc>任务与规划</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="50.4" cy="496.08" width="100.8" height="14.4"/>
+			<rect x="0" y="488.88" width="100.8" height="14.4" class="st5"/>
+			<text x="29.15" y="498.63" class="st13" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>任务与规划</text>		</g>
+		<g id="shape398-774" v:mID="398" v:groupContext="shape" transform="translate(224.64,-464.4)">
+			<title>ClosedLoop_Legend_Line1</title>
+			<path d="M0 503.28 L25.92 503.28" class="st40"/>
+		</g>
+		<g id="shape399-777" v:mID="399" v:groupContext="shape" transform="translate(257.76,-457.2)">
+			<title>ClosedLoop_Legend_Text1</title>
+			<desc>执行反馈</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="50.4" cy="496.08" width="100.8" height="14.4"/>
+			<rect x="0" y="488.88" width="100.8" height="14.4" class="st5"/>
+			<text x="33.4" y="498.63" class="st13" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>执行反馈</text>		</g>
+		<g id="shape400-780" v:mID="400" v:groupContext="shape" transform="translate(224.64,-447.12)">
+			<title>ClosedLoop_Legend_Line2</title>
+			<path d="M0 503.28 L25.92 503.28" class="st87"/>
+		</g>
+		<g id="shape401-783" v:mID="401" v:groupContext="shape" transform="translate(257.76,-439.92)">
+			<title>ClosedLoop_Legend_Text2</title>
+			<desc>实测/预测参考</desc>
+			<v:textBlock v:margins="rect(1.08,1.08,1.08,1.08)" v:tabSpace="42.5197"/>
+			<v:textRect cx="50.4" cy="496.08" width="100.8" height="14.4"/>
+			<rect x="0" y="488.88" width="100.8" height="14.4" class="st5"/>
+			<text x="22.77" y="498.63" class="st13" v:langID="2052"><v:paragraph v:horizAlign="1"/><v:tabList/>实测/预测参考</text>		</g>
+	</g>
+</svg>

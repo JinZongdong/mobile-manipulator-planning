@@ -1,0 +1,58 @@
+{
+  "pack": "results/manual/opt_20261123_sp3_ee_kernel/runs",
+  "first_round_s": {
+    "988": {
+      "p1sp3": 55.6,
+      "p1": 45.2,
+      "g": 31.7
+    },
+    "483": {
+      "p1sp3": 23.3,
+      "p1": 31.2,
+      "g": 28.6
+    },
+    "234": {
+      "p1sp3": 19.6,
+      "p1": 27.5,
+      "g": 62.5
+    },
+    "363": {
+      "p1sp3": 28.7,
+      "p1": 37.2,
+      "g": 35.8
+    }
+  },
+  "completion_this_pack": {
+    "988": {
+      "p1sp3": 3,
+      "p1": 3,
+      "g": 3
+    },
+    "483": {
+      "p1sp3": 3,
+      "p1": 3,
+      "g": 2
+    },
+    "234": {
+      "p1sp3": 3,
+      "p1": 3,
+      "g": 3
+    },
+    "363": {
+      "p1sp3": 3,
+      "p1": 3,
+      "g": 3
+    }
+  },
+  "completion_eight_layouts": {
+    "D/P1": 8,
+    "几何": 6,
+    "名义": 7,
+    "贪心": 1
+  },
+  "exports": [
+    "output/research/figures/fig19_packaged_method_vs_geometry.png",
+    "output/research/figures/fig19_packaged_method_vs_geometry.pdf",
+    "output/research/figures/fig19_packaged_method_vs_geometry.svg"
+  ]
+}

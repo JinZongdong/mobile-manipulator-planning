@@ -1,0 +1,308 @@
+<mujoco model="mobile_pick_arm">
+  <compiler angle="degree" coordinate="local" autolimits="true"/>
+
+  <asset>
+    <texture name="grid" type="2d" builtin="checker" width="512" height="512"
+             rgb1="0.32 0.32 0.36" rgb2="0.23 0.23 0.26"/>
+    <material name="wheel" rgba="0.08 0.09 0.10 1"/>
+    <material name="table" texture="grid" texrepeat="2 2" reflectance="0.05"/>
+    <material name="arm" rgba="0.78 0.80 0.84 1"/>
+    <material name="dark" rgba="0.24 0.25 0.29 1"/>
+    <material name="metal" rgba="0.58 0.61 0.66 1"/>
+    <material name="pad" rgba="0.10 0.11 0.12 1"/>
+    <material name="red" rgba="0.85 0.12 0.12 1"/>
+    <material name="blue" rgba="0.10 0.30 0.85 1"/>
+    <material name="yellow" rgba="0.92 0.72 0.08 1"/>
+    <material name="green" rgba="0.05 0.75 0.30 1"/>
+  </asset>
+
+  <!-- 各类关节分别设置，避免悬架和车轮继承机械臂的静摩擦。 -->
+  <default>
+    <geom contype="1" conaffinity="1" solref="0.030 1"
+          solimp="0.90 0.95 0.001"/>
+    <default class="arm_joint">
+      <joint damping="2.0" armature="0.015" frictionloss="0.08"/>
+    </default>
+    <default class="gripper_joint">
+      <joint damping="0.8" armature="0.002" frictionloss="0.015"/>
+    </default>
+    <default class="wheel_joint">
+      <joint damping="0.025" armature="0.004" frictionloss="0.012"/>
+    </default>
+    <default class="suspension_joint">
+      <joint damping="140" armature="0.002" frictionloss="0"/>
+    </default>
+  </default>
+
+  <!-- implicitfast 对含阻尼的关节更稳定；Newton + elliptic 提供平滑轮地摩擦。 -->
+  <option timestep="0.002" integrator="implicitfast" solver="Newton"
+          cone="elliptic" iterations="80" tolerance="1e-9" impratio="5"/>
+
+  <visual>
+    <global offwidth="1280" offheight="960"/>
+    <!-- 相机随动补光只影响可视化，不参与动力学；保证轮轴和夹爪接触面
+         在论文截图及交互视窗中仍可辨认。 -->
+    <headlight ambient="0.30 0.30 0.30" diffuse="0.72 0.72 0.72"
+               specular="0.12 0.12 0.12" active="1"/>
+  </visual>
+
+  <worldbody>
+    <light name="top" pos="0 0 3.0" dir="0 0 -1" directional="true" diffuse="0.9 0.9 0.9"/>
+    <light name="side" pos="-1.5 1.5 2.0" dir="0.8 -0.6 -1" directional="true" diffuse="0.4 0.4 0.4"/>
+
+    <geom name="floor" type="plane" size="3 3 0.1" rgba="0.15 0.15 0.17 1"
+          friction="0.9 0.005 0.0001"/>
+    <geom name="obs1" type="box" size="0.09 0.09 0.08" pos="0.35 -0.30 0.08" material="dark"/>
+    <geom name="obs2" type="box" size="0.07 0.12 0.07" pos="-0.15 0.45 0.07" material="dark"/>
+    <geom name="obs3" type="box" size="0.10 0.08 0.09" pos="0.60 0.25 0.09" material="dark"/>
+    <geom name="place_area" type="cylinder" size="0.19 0.002" pos="-0.45 0.55 0.002"
+          material="green" contype="0" conaffinity="0"/>
+
+    <body name="block_red" pos="0.55 0.60 0.03">
+      <freejoint/>
+      <geom name="block_red_g" type="box" size="0.03 0.03 0.03" material="red"
+            mass="0.05" friction="1.0 0.01 0.001"/>
+    </body>
+    <body name="block_blue" pos="0.25 -0.55 0.03">
+      <freejoint/>
+      <geom name="block_blue_g" type="box" size="0.03 0.03 0.03" material="blue"
+            mass="0.05" friction="1.0 0.01 0.001"/>
+    </body>
+    <body name="block_yellow" pos="-0.55 -0.25 0.03">
+      <freejoint/>
+      <geom name="block_yellow_g" type="box" size="0.03 0.03 0.03" material="yellow"
+            mass="0.05" friction="1.0 0.01 0.001"/>
+    </body>
+
+    <camera name="cam_top" mode="fixed" pos="0 0 2.4" euler="0 0 0" fovy="60"/>
+
+    <!-- 四轮滑移转向底盘。每个轮子依次通过竖向等效顺应和滚动铰链连接车架。
+         四根短半轴相互独立，左右轮之间没有会妨碍差速转向的刚性通轴。 -->
+    <body name="chassis" pos="-0.9 -0.8 0">
+      <freejoint/>
+      <geom name="chassis_g" type="box" size="0.21 0.14 0.045" pos="0 0 0.145"
+            material="dark" mass="3.4"/>
+      <geom name="battery_g" type="box" size="0.075 0.095 0.027" pos="-0.055 0 0.125"
+            material="dark" contype="0" conaffinity="0" mass="3.0"/>
+
+      <!-- 固定导向座；移动滑块和短轴位于对应 suspension body 内。 -->
+      <geom name="guide_fl_g" type="box" size="0.026 0.012 0.044" pos="0.16 0.147 0.087"
+            material="dark" contype="0" conaffinity="0" mass="0.035"/>
+      <geom name="guide_fr_g" type="box" size="0.026 0.012 0.044" pos="0.16 -0.147 0.087"
+            material="dark" contype="0" conaffinity="0" mass="0.035"/>
+      <geom name="guide_rl_g" type="box" size="0.026 0.012 0.044" pos="-0.16 0.147 0.087"
+            material="dark" contype="0" conaffinity="0" mass="0.035"/>
+      <geom name="guide_rr_g" type="box" size="0.026 0.012 0.044" pos="-0.16 -0.147 0.087"
+            material="dark" contype="0" conaffinity="0" mass="0.035"/>
+
+      <body name="susp_fl" pos="0.16 0.18 0.054">
+        <joint name="fl_sus" class="suspension_joint" type="slide" axis="0 0 1"
+               range="-0.015 0.015" stiffness="3000"/>
+        <geom name="carrier_fl_g" type="box" size="0.022 0.012 0.035" pos="0 -0.033 0.032"
+              material="metal" contype="0" conaffinity="0" mass="0.045"/>
+        <geom name="axle_fl_g" type="capsule" fromto="0 -0.052 0 0 0.006 0" size="0.009"
+              material="metal" contype="0" conaffinity="0" mass="0.035"/>
+        <body name="wheel_fl">
+          <joint name="fl" class="wheel_joint" type="hinge" axis="0 1 0"/>
+          <geom name="wheel_fl_g" type="ellipsoid" size="0.054 0.022 0.054"
+                rgba="0 0 0 0" friction="1.05 0.005 0.0001" mass="0.22"/>
+          <geom name="wheel_fl_vis" type="cylinder" size="0.053 0.025"
+                quat="0.7071068 0.7071068 0 0" material="wheel"
+                contype="0" conaffinity="0" mass="0"/>
+          <geom name="hub_fl_g" type="cylinder" size="0.020 0.027"
+                quat="0.7071068 0.7071068 0 0" material="metal"
+                contype="0" conaffinity="0" mass="0"/>
+        </body>
+      </body>
+
+      <body name="susp_fr" pos="0.16 -0.18 0.054">
+        <joint name="fr_sus" class="suspension_joint" type="slide" axis="0 0 1"
+               range="-0.015 0.015" stiffness="3000"/>
+        <geom name="carrier_fr_g" type="box" size="0.022 0.012 0.035" pos="0 0.033 0.032"
+              material="metal" contype="0" conaffinity="0" mass="0.045"/>
+        <geom name="axle_fr_g" type="capsule" fromto="0 0.052 0 0 -0.006 0" size="0.009"
+              material="metal" contype="0" conaffinity="0" mass="0.035"/>
+        <body name="wheel_fr">
+          <joint name="fr" class="wheel_joint" type="hinge" axis="0 1 0"/>
+          <geom name="wheel_fr_g" type="ellipsoid" size="0.054 0.022 0.054"
+                rgba="0 0 0 0" friction="1.05 0.005 0.0001" mass="0.22"/>
+          <geom name="wheel_fr_vis" type="cylinder" size="0.053 0.025"
+                quat="0.7071068 0.7071068 0 0" material="wheel"
+                contype="0" conaffinity="0" mass="0"/>
+          <geom name="hub_fr_g" type="cylinder" size="0.020 0.027"
+                quat="0.7071068 0.7071068 0 0" material="metal"
+                contype="0" conaffinity="0" mass="0"/>
+        </body>
+      </body>
+
+      <body name="susp_rl" pos="-0.16 0.18 0.054">
+        <joint name="rl_sus" class="suspension_joint" type="slide" axis="0 0 1"
+               range="-0.015 0.015" stiffness="3000"/>
+        <geom name="carrier_rl_g" type="box" size="0.022 0.012 0.035" pos="0 -0.033 0.032"
+              material="metal" contype="0" conaffinity="0" mass="0.045"/>
+        <geom name="axle_rl_g" type="capsule" fromto="0 -0.052 0 0 0.006 0" size="0.009"
+              material="metal" contype="0" conaffinity="0" mass="0.035"/>
+        <body name="wheel_rl">
+          <joint name="rl" class="wheel_joint" type="hinge" axis="0 1 0"/>
+          <geom name="wheel_rl_g" type="ellipsoid" size="0.054 0.022 0.054"
+                rgba="0 0 0 0" friction="1.05 0.005 0.0001" mass="0.22"/>
+          <geom name="wheel_rl_vis" type="cylinder" size="0.053 0.025"
+                quat="0.7071068 0.7071068 0 0" material="wheel"
+                contype="0" conaffinity="0" mass="0"/>
+          <geom name="hub_rl_g" type="cylinder" size="0.020 0.027"
+                quat="0.7071068 0.7071068 0 0" material="metal"
+                contype="0" conaffinity="0" mass="0"/>
+        </body>
+      </body>
+
+      <body name="susp_rr" pos="-0.16 -0.18 0.054">
+        <joint name="rr_sus" class="suspension_joint" type="slide" axis="0 0 1"
+               range="-0.015 0.015" stiffness="3000"/>
+        <geom name="carrier_rr_g" type="box" size="0.022 0.012 0.035" pos="0 0.033 0.032"
+              material="metal" contype="0" conaffinity="0" mass="0.045"/>
+        <geom name="axle_rr_g" type="capsule" fromto="0 0.052 0 0 -0.006 0" size="0.009"
+              material="metal" contype="0" conaffinity="0" mass="0.035"/>
+        <body name="wheel_rr">
+          <joint name="rr" class="wheel_joint" type="hinge" axis="0 1 0"/>
+          <geom name="wheel_rr_g" type="ellipsoid" size="0.054 0.022 0.054"
+                rgba="0 0 0 0" friction="1.05 0.005 0.0001" mass="0.22"/>
+          <geom name="wheel_rr_vis" type="cylinder" size="0.053 0.025"
+                quat="0.7071068 0.7071068 0 0" material="wheel"
+                contype="0" conaffinity="0" mass="0"/>
+          <geom name="hub_rr_g" type="cylinder" size="0.020 0.027"
+                quat="0.7071068 0.7071068 0 0" material="metal"
+                contype="0" conaffinity="0" mass="0"/>
+        </body>
+      </body>
+
+      <!-- 紧凑型 4-DoF 机械臂：固定立柱 -> 回转台 -> 大臂 -> 小臂 -> 腕部。 -->
+      <body name="pedestal" pos="0 0 0.19">
+        <geom name="pedestal_g" type="cylinder" size="0.064 0.050" pos="0 0 0.050"
+              material="dark" mass="1.25"/>
+        <body name="turret" pos="0 0 0.10">
+          <joint name="j0" class="arm_joint" type="hinge" axis="0 0 1" range="-170 170"/>
+          <geom name="turret_g" type="cylinder" size="0.057 0.042" pos="0 0 0.006"
+                material="arm" mass="0.65"/>
+          <body name="upper_arm">
+            <joint name="j1" class="arm_joint" type="hinge" axis="0 1 0" range="-100 70"/>
+            <geom name="shoulder_g" type="sphere" size="0.045" material="dark" mass="0.12"/>
+            <geom name="link1_g" type="capsule" size="0.029" fromto="0 0 0 0.28 0 0"
+                  material="arm" mass="0.55"/>
+            <body name="forearm" pos="0.28 0 0">
+              <joint name="j2" class="arm_joint" type="hinge" axis="0 1 0" range="-60 150"/>
+              <geom name="elbow_g" type="sphere" size="0.038" material="dark" mass="0.10"/>
+              <geom name="link2_g" type="capsule" size="0.025" fromto="0 0 0 0.24 0 0"
+                    material="arm" mass="0.38"/>
+              <body name="wrist" pos="0.24 0 0">
+                <joint name="j3" class="arm_joint" type="hinge" axis="0 1 0" range="-150 150"/>
+                <geom name="wrist_joint_g" type="sphere" size="0.031" material="arm" mass="0.08"/>
+                <geom name="wrist_g" type="box" size="0.038 0.040 0.018" pos="0 0 0"
+                      material="dark" mass="0.20"/>
+                <geom name="palm_g" type="box" size="0.058 0.043 0.010" pos="0 0 -0.018"
+                      material="dark" mass="0.12"/>
+
+                <!-- 夹持中心与两个 6cm 高指垫中心重合；方块中心对准 grip_site。 -->
+                <site name="grip_site" type="sphere" size="0.004" pos="0 0 -0.062"
+                      rgba="1 0 0 0"/>
+                <!-- 106 mm 开口给停车/视觉误差留出约23 mm单侧导入余量；
+                     闭合至关节行程末端前即接触60 mm方块，由5 N执行器限力。 -->
+                <body name="finger_left" pos="-0.065 0 0">
+                  <joint name="gripper_l" class="gripper_joint" type="slide" axis="1 0 0"
+                         range="0 0.025"/>
+                  <geom name="finger_left_vis" type="box" size="0.011 0.028 0.038"
+                        pos="0 0 -0.054" material="dark" contype="0" conaffinity="0" mass="0.035"/>
+                  <geom name="finger_left_pad_g" type="box" size="0.008 0.024 0.030"
+                        pos="0.004 0 -0.062" material="pad"
+                        friction="1.35 0.01 0.001" condim="4" priority="1"
+                        solref="0.004 1" solimp="0.95 0.99 0.001" mass="0.015"/>
+                  <!-- 触觉包络比碰撞垫各方向大1 mm，覆盖接触点落在几何边界
+                       时的浮点误差，不改变任何接触或质量属性。 -->
+                  <site name="left_pad_touch_site" type="box" size="0.009 0.025 0.031"
+                        pos="0.004 0 -0.062" rgba="0 0 0 0"/>
+                </body>
+                <body name="finger_right" pos="0.065 0 0">
+                  <joint name="gripper_r" class="gripper_joint" type="slide" axis="-1 0 0"
+                         range="0 0.025"/>
+                  <geom name="finger_right_vis" type="box" size="0.011 0.028 0.038"
+                        pos="0 0 -0.054" material="dark" contype="0" conaffinity="0" mass="0.035"/>
+                  <geom name="finger_right_pad_g" type="box" size="0.008 0.024 0.030"
+                        pos="-0.004 0 -0.062" material="pad"
+                        friction="1.35 0.01 0.001" condim="4" priority="1"
+                        solref="0.004 1" solimp="0.95 0.99 0.001" mass="0.015"/>
+                  <site name="right_pad_touch_site" type="box" size="0.009 0.025 0.031"
+                        pos="-0.004 0 -0.062" rgba="0 0 0 0"/>
+                </body>
+              </body>
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+
+  <contact>
+    <!-- pedestal 与 upper_arm 由中间的回转台相邻连接；两者的可视/碰撞
+         几何在肩轴处有意相交。排除这组相邻结构件的自碰撞，避免俯仰关节
+         被 45 mm 的初始穿透接触锁住。环境、底盘和非相邻连杆碰撞仍保留。 -->
+    <exclude body1="pedestal" body2="upper_arm"/>
+    <!-- MuJoCo 的接触切向基由碰撞器生成；对 plane-ellipsoid 使用不同的
+         两个滑动摩擦系数会把牵引方向绑定到不稳定的接触基。这里采用
+         旋转不变的各向同性 Coulomb 基线；真实轮胎各向异性留给后续
+         基于实物数据的轮胎/接触插件标定。 -->
+    <pair name="floor_fl" geom1="floor" geom2="wheel_fl_g" condim="6"
+          friction="0.55 0.55 0.003 0.0002 0.0002"
+          solref="0.030 1" solimp="0.90 0.95 0.001"/>
+    <pair name="floor_fr" geom1="floor" geom2="wheel_fr_g" condim="6"
+          friction="0.55 0.55 0.003 0.0002 0.0002"
+          solref="0.030 1" solimp="0.90 0.95 0.001"/>
+    <pair name="floor_rl" geom1="floor" geom2="wheel_rl_g" condim="6"
+          friction="0.55 0.55 0.003 0.0002 0.0002"
+          solref="0.030 1" solimp="0.90 0.95 0.001"/>
+    <pair name="floor_rr" geom1="floor" geom2="wheel_rr_g" condim="6"
+          friction="0.55 0.55 0.003 0.0002 0.0002"
+          solref="0.030 1" solimp="0.90 0.95 0.001"/>
+  </contact>
+
+  <equality>
+    <joint name="gripper_sync" joint1="gripper_l" joint2="gripper_r"
+           polycoef="0 1 0 0 0" solref="0.005 1"/>
+    <!-- 以下 weld 只是运输阶段的数值辅助约束：控制器必须先检测双指接触，
+         再完成无 weld 的真实探测抬升，确认物块离地后才允许启用。 -->
+    <weld name="carry_red" body1="wrist" body2="block_red" active="false"
+          solref="0.01 1" solimp="0.95 0.99 0.001"/>
+    <weld name="carry_blue" body1="wrist" body2="block_blue" active="false"
+          solref="0.01 1" solimp="0.95 0.99 0.001"/>
+    <weld name="carry_yellow" body1="wrist" body2="block_yellow" active="false"
+          solref="0.01 1" solimp="0.95 0.99 0.001"/>
+  </equality>
+
+  <tendon>
+    <fixed name="gripper_tendon" limited="true" range="0 0.05">
+      <joint joint="gripper_l" coef="1"/>
+      <joint joint="gripper_r" coef="1"/>
+    </fixed>
+  </tendon>
+
+  <actuator>
+    <velocity name="a_fl" joint="fl" kv="1.5" ctrlrange="-24 24" forcerange="-1.2 1.2"/>
+    <velocity name="a_fr" joint="fr" kv="1.5" ctrlrange="-24 24" forcerange="-1.2 1.2"/>
+    <velocity name="a_rl" joint="rl" kv="1.5" ctrlrange="-24 24" forcerange="-1.2 1.2"/>
+    <velocity name="a_rr" joint="rr" kv="1.5" ctrlrange="-24 24" forcerange="-1.2 1.2"/>
+    <position name="a_j0" joint="j0" kp="220" kv="12"
+              ctrlrange="-2.97 2.97" forcerange="-12 12"/>
+    <position name="a_j1" joint="j1" kp="280" kv="14"
+              ctrlrange="-1.75 1.22" forcerange="-28 28"/>
+    <position name="a_j2" joint="j2" kp="240" kv="12"
+              ctrlrange="-1.05 2.62" forcerange="-20 20"/>
+    <position name="a_j3" joint="j3" kp="150" kv="7"
+              ctrlrange="-2.62 2.62" forcerange="-7 7"/>
+    <!-- 单一 tendon 执行器闭合两指；总广义夹紧力限制在约 5 N。 -->
+    <position name="a_grip" tendon="gripper_tendon" kp="110"
+              ctrlrange="0 0.05" forcerange="-5 5"/>
+  </actuator>
+
+  <sensor>
+    <touch name="touch_left" site="left_pad_touch_site"/>
+    <touch name="touch_right" site="right_pad_touch_site"/>
+  </sensor>
+</mujoco>
